@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marekpl2.github.io/signalpulse/sitemap.xml
