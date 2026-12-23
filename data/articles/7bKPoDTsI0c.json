@@ -1,0 +1,78 @@
+{
+  "youtube_video_id": "7bKPoDTsI0c",
+  "category": "TECH",
+  "published_at": "2026-12-23T19:40:07.314997+00:00",
+  "source_name": "Hacker News (github.com)",
+  "source_url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "tags": [
+    "hacker-news",
+    "github",
+    "online-communities",
+    "tech-culture",
+    "documentation"
+  ],
+  "en": {
+    "title": "GitHub Repo Reveals Hacker News's Hidden Norms and Features",
+    "summary": "A GitHub repository by minimaxir compiles hidden norms and undocumented features of Hacker News that do not appear in its official Guidelines or FAQ. The project pulls the forum's unwritten playbook into the open, giving builders and readers a clearer look at how the minimalist tech community actually operates.",
+    "read_minutes": 3,
+    "takeaways": [
+      "A GitHub repository maintained by minimaxir collects Hacker News norms and features left out of the official Guidelines and FAQ.",
+      "Behind the forum's stripped-down interface of links and text sits an informal playbook that shapes everyday participation.",
+      "Documenting unspoken community behaviors makes minimal platforms easier for newcomers and builders to navigate."
+    ],
+    "sections": [
+      {
+        "heading": "What Happened",
+        "paragraphs": [
+          "Hacker News presents itself as one of the simplest tech forums on the web, built around raw links, plain text, and concise documentation. Yet as a GitHub repository from minimaxir highlights, the site runs on more than what is written in its official Guidelines and FAQ. The repository, hacker-news-undocumented, gathers hidden norms and undocumented features into a single reference for curious readers and builders. Rather than relying solely on official pages, the project brings scattered community knowledge into one accessible place.",
+          "The compilation drew attention on Hacker News itself, reflecting broad curiosity about how longtime communities actually function beneath the surface. For anyone trying to participate without stepping on unspoken conventions, seeing those norms written down closes a gap that official documentation leaves open."
+        ]
+      },
+      {
+        "heading": "How It Works",
+        "paragraphs": [
+          "Every mature online platform develops a layer of informal rules that sit alongside its formal policy documents. Official Guidelines and FAQs tend to stay brief and focused on core expectations, leaving subtle behaviors, unwritten conventions, and lesser-known features to be discovered through observation over time. Community-curated repositories bridge that gap by collecting practical details in version-controlled plain text where readers can consult them at once. In practice, that turns tribal knowledge passed around informally into a shared, readable guide."
+        ]
+      },
+      {
+        "heading": "What Comes Next",
+        "paragraphs": [
+          "As long as platforms prioritize minimalism in their interfaces and documentation, external guides will continue filling the space between official rules and lived community habits. Still, community-maintained lists come with natural limits, because platform norms evolve and undocumented behaviors can shift without notice. Readers and builders benefit most when treating such repositories as helpful orientation rather than permanent law. The broader takeaway reaches beyond Hacker News, inviting closer scrutiny of the unspoken playbooks shaping other corners of tech culture."
+        ]
+      }
+    ],
+    "why_it_matters": "Minimalist software hides real social complexity behind simple screens, often creating an invisible learning curve for newcomers. Putting unwritten norms on the page lowers that barrier and sparks a healthier conversation about how online communities actually work."
+  },
+  "pl": {
+    "title": "Repozytorium na GitHubie odsłania nieopisane zasady i funkcje Hacker News",
+    "summary": "Repozytorium minimaxir na GitHubie zbiera w jednym miejscu ukryte normy i nieudokumentowane funkcje Hacker News, których nie znajdziemy w oficjalnych wytycznych ani FAQ. Projekt wyciąga na światło dzienne niepisany kodeks tego kultowego forum, ułatwiając twórcom i czytelnikom zrozumienie, jak naprawdę działa ta minimalistyczna społeczność.",
+    "read_minutes": 3,
+    "takeaways": [
+      "Repozytorium stworzone przez minimaxir porządkuje normy i funkcje Hacker News pominięte w oficjalnych wytycznych oraz FAQ.",
+      "Za surowym interfejsem opartym na linkach i tekście kryje się nieformalny zestaw zasad wpływających na codzienną aktywność użytkowników.",
+      "Spisywanie niepisanych reguł sprawia, że nawet proste w swojej formie platformy stają się bardziej przejrzyste dla nowych odbiorców."
+    ],
+    "sections": [
+      {
+        "heading": "Co się wydarzyło",
+        "paragraphs": [
+          "Hacker News uchodzi za jedno z najprostszych forów technologicznych w sieci, oparte niemal wyłącznie na surowych linkach, tekście i zwięzłej dokumentacji. Jak pokazuje repozytorium opublikowane na GitHubie przez minimaxir, funkcjonowanie serwisu wykracza jednak daleko poza oficjalne wytyczne i FAQ. Projekt hacker-news-undocumented zbiera ukryte normy oraz nieudokumentowane funkcje w jednym miejscu, udostępniając je dociekliwym czytelnikom i twórcom. Zamiast skazywać użytkowników na domysły, inicjatywa przekłada rozproszoną wiedzę społeczności na spójny przewodnik.",
+          "Zestawienie przyciągnęło uwagę samego Hacker News, co dobrze oddaje naturalne zainteresowanie mechanizmami działającymi pod powierzchnią znanych serwisów. Dla osób chcących brać udział w dyskusji bez naruszania niepisanych konwencji spisanie tych reguł wypełnia lukę pozostawioną przez oficjalne strony."
+        ]
+      },
+      {
+        "heading": "Jak to działa",
+        "paragraphs": [
+          "Każda dojrzała platforma internetowa z czasem wytwarza warstwę nieformalnych zwyczajów, które działają równolegle do oficjalnego regulaminu. Wytyczne i sekcje FAQ zwykle pozostają krótkie i skupiają się na podstawowych oczekiwaniach, przez co subtelne konwencje oraz mniej znane funkcje odkrywa się dopiero w trakcie korzystania z serwisu. Repozytoria prowadzone przez społeczność wypełniają tę lukę, gromadząc praktyczne obserwacje w jednym łatwo dostępnym miejscu. W efekcie nieformalna wiedza krążąca dotąd między stałymi bywalcami zamienia się w przejrzyste źródło dla wszystkich."
+        ]
+      },
+      {
+        "heading": "Co dalej",
+        "paragraphs": [
+          "Dopóki serwisy stawiają na minimalizm w interfejsie i dokumentacji, zewnętrzne opracowania będą zapełniać przestrzeń między oficjalnymi zasadami a realnymi nawykami użytkowników. Takie zestawienia mają jednak swoje naturalne ograniczenia, ponieważ normy społeczności ewoluują, a nieudokumentowane zachowania mogą zmieniać się bez zapowiedzi. Czytelnicy i twórcy najwięcej zyskają, traktując podobne repozytoria jako praktyczny punkt odniesienia, a nie niezmienne prawo. Cały temat wykracza zresztą poza sam Hacker News i skłania do uważniejszego przyjrzenia się niepisanym regułom w innych zakątkach branży technologicznej."
+        ]
+      }
+    ],
+    "why_it_matters": "Minimalistyczne narzędzia często skrywają za prostym ekranem złożoną dynamikę społeczną, tworząc niewidzialny próg wejścia dla nowych użytkowników. Spisywanie niepisanych norm obniża tę barierę i otwiera rzeczową rozmowę o tym, jak w praktyce funkcjonują internetowe społeczności."
+  }
+}
