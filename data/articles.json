@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-22T18:03:22.679891+00:00",
-  "count": 8,
+  "updated_at": "2026-12-23T09:02:41.451499+00:00",
+  "count": 9,
   "articles": [
+    {
+      "youtube_video_id": "ZuLkXXwMwO0",
+      "category": "SPACE",
+      "published_at": "2026-12-23T09:02:16.605399+00:00",
+      "source_name": "Hacker News (space.com)",
+      "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "tags": [
+        "SpaceX",
+        "Starship",
+        "Flight 16",
+        "reusable rockets",
+        "spaceflight"
+      ],
+      "en": {
+        "title": "SpaceX Catches Starship Flight 16 for First Full Orbital Recovery",
+        "summary": "SpaceX closed out its 2026 Starship campaign with Flight 16, achieving the first full recovery of an orbital rocket. By catching the vehicle instead of discarding it, the milestone turns full orbital reusability from a long-standing ambition into a demonstrated reality.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Starship Flight 16 achieved the first full recovery of an orbital rocket.",
+          "The milestone closed out SpaceX's final Starship launch of 2026.",
+          "Full recovery challenges the decades-old spaceflight model of expending orbital hardware."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "On its final Starship launch of 2026, SpaceX completed a historic catch during Flight 16 to achieve the first full recovery of an orbital rocket. For decades, reaching orbit meant engineering extraordinarily complex vehicles only to sacrifice key hardware on every mission. Flight 16 broke that pattern by bringing the orbital launch system back intact instead of letting it burn up or sink into the ocean.",
+              "The achievement caps SpaceX's 2026 flight campaign on a defining note for the broader aerospace industry. What had long been framed as an ambitious engineering goal was demonstrated in live flight operations."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Full recovery requires every part of an orbital rocket to survive the intense demands of launch, flight, and return so that it can be retrieved rather than discarded. Unlike partial reusability, which still loses critical sections of a launch vehicle after each mission, a fully recoverable architecture aims to treat the entire rocket as durable, repeat-use hardware. Catching the vehicle directly at the return site eliminates the need to leave spent stages at sea or rely solely on disposable structures. In practice, it pairs precision guidance with ground-side capture systems designed to halt returning flight hardware safely."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "Proving that a full recovery is possible is a breakthrough, yet turning it into routine flight operations remains a formidable engineering and operational challenge. Teams will need to inspect recovered hardware thoroughly, understand wear from launch and return, and demonstrate that vehicles can be refurbished quickly and reliably. Even with those hurdles ahead, demonstrating full orbital recovery fundamentally changes how engineers plan future launch systems and mission economics. The central question now shifts from whether an orbital rocket can be recovered whole to how soon full reusability can feel as ordinary as commercial aviation."
+            ]
+          }
+        ],
+        "why_it_matters": "Throughout the entire space age, orbital flight relied on building sophisticated machines only to throw them away after a single trip. Achieving the first full recovery of an orbital rocket opens the door to treating space access as a repeatable transportation system rather than a series of disposable expeditions."
+      },
+      "pl": {
+        "title": "SpaceX łapie Starshipa Flight 16: pierwszy pełny odzysk rakiety orbitalnej",
+        "summary": "W swoim ostatnim starcie Starshipa w 2026 roku SpaceX dokonało przełomu podczas misji Flight 16, realizując pierwszy w historii pełny odzysk rakiety orbitalnej. Zamiast spisywać kosztowny sprzęt na straty, firma udowodniła, że loty na orbitę mogą opierać się na w pełni wielorazowym systemie transportowym.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Misja Starship Flight 16 przyniosła pierwszy w historii pełny odzysk rakiety orbitalnej.",
+          "Był to ostatni start rakiety Starship zrealizowany przez SpaceX w 2026 roku.",
+          "Przełom podważa dotychczasowy model lotów kosmicznych oparty na jednorazowym sprzęcie."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Podczas misji Flight 16, wieńczącej program startów Starshipa w 2026 roku, SpaceX przeprowadziło historyczne przechwycenie rakiety i jako pierwsze w dziejach odzyskało w całości system orbitalny. Przez całą erę podboju kosmosu dostanie się na orbitę wiązało się z budową niezwykle zaawansowanych maszyn wyłącznie po to, by stracić je po jednym locie. Tym razem rakieta wróciła w jednym kawałku zamiast spłonąć w atmosferze lub zatonąć w oceanie.",
+              "Tym wydarzeniem SpaceX zamknęło rok mocnym akcentem dla całej branży kosmicznej. Cel, który przez dekady uchodził za nieosiągalny, został po raz pierwszy zrealizowany w rzeczywistym locie orbitalnym."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Pełny odzysk wymaga, aby cała rakieta orbitalna przetrwała ekstremalne obciążenia startu, lotu i powrotu, zamiast ulegać zniszczeniu po wykonaniu zadania. W przeciwieństwie do częściowej wielorazowości, w której część konstrukcji wciąż przepada przy każdej misji, taka architektura zakłada wielokrotne wykorzystanie kompletnego pojazdu. Bezpośrednie przechwycenie wracającego sprzętu eliminuje konieczność wyławiania go z morza i ogranicza zależność od jednorazowych rozwiązań. Opiera się ono na połączeniu precyzyjnego naprowadzania z naziemnym systemem odbioru, który bezpiecznie wyhamowuje rakietę."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Udowodnienie, że pełny odzysk jest możliwy, to ogromny krok naprzód, ale przekształcenie go w rutynową operację pozostaje poważnym wyzwaniem inżynieryjnym i logistycznym. Zespoły będą musiały dokładnie ocenić stan odzyskanego sprzętu, zbadać zużycie wynikające ze startu oraz powrotu i pokazać, że rakiety można szybko oraz niezawodnie przygotowywać do kolejnych misji. Mimo tych barier sam fakt udanego odzysku fundamentalnie zmienia sposób myślenia o projektowaniu przyszłych systemów nośnych i ekonomii lotów. Najważniejsze pytanie brzmi dziś nie czy rakietę orbitalną da się odzyskać w całości, lecz kiedy starty w kosmos staną się tak powszechne jak loty pasażerskie."
+            ]
+          }
+        ],
+        "why_it_matters": "Przez całą historię astronautyki dostęp do orbity opierał się na konstruowaniu zaawansowanego sprzętu wyłącznie na jeden lot. Pierwszy pełny odzysk rakiety orbitalnej otwiera drogę do traktowania lotów kosmicznych jak powtarzalnego systemu transportowego, a nie serii jednorazowych wypraw."
+      }
+    },
     {
       "youtube_video_id": "iGvgDnPHW18",
       "category": "AI",
