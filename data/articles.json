@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-24T09:03:28.798933+00:00",
-  "count": 11,
+  "updated_at": "2026-12-24T18:02:43.735021+00:00",
+  "count": 12,
   "articles": [
+    {
+      "youtube_video_id": "m1sc7hx86g4",
+      "category": "AI",
+      "published_at": "2026-12-24T18:02:21.328602+00:00",
+      "source_name": "Hacker News (vectorwire.ai)",
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "AI Models",
+        "AI Chips",
+        "Tech Strategy"
+      ],
+      "en": {
+        "title": "Nvidia Enters the Frontier AI Model Race and Rethinks Chip Sales",
+        "summary": "In his first interview since reinstatement, Jensen Huang stated that Nvidia will become a frontier AI model company while renting rather than selling chips wherever questions exist. The shift positions the dominant hardware supplier as a direct competitor to its own customers and tightens its control across the entire AI stack.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Nvidia plans to compete directly as a frontier AI model company rather than focusing solely on hardware supply.",
+          "Where questions exist around chip transfers, Nvidia intends to rent hardware instead of selling it outright.",
+          "Combining frontier model development with controlled compute access gives Nvidia stronger leverage across the AI stack."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "In his first interview since reinstatement, Jensen Huang announced a major strategic shift by stating that Nvidia will now operate as a frontier AI model company. For years, the broader artificial intelligence industry has relied on Nvidia primarily as the core hardware engine powering AI development across the sector. By stepping straight onto the model battlefield, the company is moving beyond supplying tools to competing directly at the top layer of AI.",
+              "Alongside the model push, Huang signaled a change in the rules governing access to Nvidia hardware. He stated that wherever questions exist, the company will opt to rent its chips rather than sell them outright."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Traditional chip sales transfer physical hardware ownership to customers, who then control how and where that compute capacity is used over its lifespan. Under a rental model, Nvidia retains ownership of the underlying silicon and grants access on a service or usage basis, making it easier to govern deployment terms and adjust availability where concerns arise. Pairing that controlled infrastructure with in-house frontier models creates tighter vertical integration from silicon up to the finished AI system. That structure concentrates strategic leverage inside a single company because competing labs depend on the same stack for the computing power needed to build rival models."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "The move raises immediate trust and competition questions for AI labs and enterprises that depend on Nvidia hardware to run their own businesses. Customers who previously viewed the chipmaker as a neutral supplier must now weigh the risks of renting compute directly from a frontier model rival. It also remains unclear how broadly the rental-first approach will apply, since Huang tied it specifically to situations where questions exist without specifying what triggers those reviews. Whether the industry accepts that balance will shape both hardware access norms and the competitive landscape of frontier AI."
+            ]
+          }
+        ],
+        "why_it_matters": "For years, Nvidia profited by remaining the essential infrastructure provider to every contender in the AI race. Entering frontier model development while restricting outright chip sales transforms the supplier into a gatekeeper and competitor at once."
+      },
+      "pl": {
+        "title": "Nvidia wchodzi w modele AI i zmienia zasady sprzedaży chipów",
+        "summary": "W pierwszym wywiadzie po przywróceniu Jensen Huang zapowiedział, że Nvidia stanie się firmą rozwijającą czołowe modele AI, a w wątpliwych przypadkach będzie wynajmować chipy zamiast je sprzedawać. Ten zwrot stawia głównego dostawcę sprzętu w roli bezpośredniego konkurenta własnych klientów i wzmacnia kontrolę koncernu nad całym stosem technologicznym AI.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Nvidia zamierza działać jako firma tworząca czołowe modele AI, wychodząc poza rolę dostawcy samego sprzętu.",
+          "Tam, gdzie pojawiają się wątpliwości dotyczące sprzedaży chipów, firma chce je wynajmować zamiast zbywać na własność.",
+          "Połączenie własnych modeli z kontrolą nad dostępem do mocy obliczeniowej daje Nvidii znacznie silniejszą pozycję na każdym poziomie ekosystemu AI."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "W pierwszym wywiadzie od czasu przywrócenia Jensen Huang ogłosił zasadniczy zwrot strategiczny, deklarując, że Nvidia będzie odtąd firmą rozwijającą czołowe modele AI. Przez lata cała branża sztucznej inteligencji traktowała koncern przede wszystkim jako fundament sprzętowy napędzający rozwój kolejnych generacji algorytmów. Wejście bezpośrednio na pole rywalizacji o najlepsze modele oznacza, że gigant nie ogranicza się już do dostarczania narzędzi, lecz zaczyna grać w tej samej lidze co jego dotychczasowi odbiorcy.",
+              "Równolegle Huang zapowiedział zmianę podejścia do zasad udostępniania sprzętu. Podkreślił, że wszędzie tam, gdzie pojawiają się pytania lub wątpliwości, Nvidia będzie wynajmować swoje chipy, zamiast sprzedawać je na własność."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Klasyczna sprzedaż chipów przenosi własność sprzętu na klienta, który zyskuje pełną swobodę decydowania o tym, jak i gdzie wykorzystuje moc obliczeniową. Model wynajmu pozwala Nvidii zachować kontrolę nad samymi układami i udostępniać je jako usługę, co ułatwia zarządzanie warunkami dostępu wszędzie tam, gdzie pojawiają się zastrzeżenia. Zestawienie tak kontrolowanej infrastruktury z rozwojem własnych modeli tworzy ścisłą integrację pionową, obejmującą wszystko od krzemu po gotowy system AI. W praktyce oznacza to większą dźwignię strategiczną po stronie jednego gracza, od którego sprzętu wciąż zależy większość konkurentów."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Zapowiedź ta wywołuje poważne pytania o zaufanie i równe warunki konkurencji wśród firm rozwijających własne rozwiązania AI. Dotychczasowi klienci, którzy widzieli w Nvidii neutralnego dostawcę mocy obliczeniowej, będą musieli ocenić ryzyko wynajmowania sprzętu od bezpośredniego rywala. Nie wiadomo też jeszcze, jak szeroko będzie stosowana zasada wynajmu, ponieważ Huang powiązał ją ogólnie z sytuacjami budzącymi wątpliwości, nie precyzując konkretnych kryteriów. Reakcja rynku na ten układ sił zdecyduje zarówno o przyszłości dostępu do sprzętu, jak i o kształcie rywalizacji w segmencie czołowych modeli AI."
+            ]
+          }
+        ],
+        "why_it_matters": "Przez lata Nvidia zarabiała na pozycji niezbędnego dostawcy infrastruktury dla wszystkich uczestników wyścigu AI. Jednoczesne wejście w segment czołowych modeli i ograniczenie sprzedaży chipów na własność zmienia ją z neutralnego zaplecza w strażnika dostępu i bezpośredniego konkurenta."
+      }
+    },
     {
       "youtube_video_id": "_YOdji5PqQ8",
       "category": "CURIOSITIES",
