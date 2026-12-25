@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark" data-page-lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backdoor w kodzie narzędzia anacron od grudnia 2025 roku — SignalPulse</title>
+  <meta name="description" content="Na liście dyskusyjnej Openwall oss-security ujawniono, że w źródłowym kodzie anacrona, podstawowego narzędzia systemu Linux, od grudnia 2025 roku ukrywał się backdoor. Informacja szybko wybiła się na " />
+  <link rel="canonical" href="https://marekpl2.github.io/signalpulse/posts/BP-6EHaJRFM.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SignalPulse" />
+  <meta property="og:title" content="Backdoor w kodzie narzędzia anacron od grudnia 2025 roku" />
+  <meta property="og:description" content="Na liście dyskusyjnej Openwall oss-security ujawniono, że w źródłowym kodzie anacrona, podstawowego narzędzia systemu Linux, od grudnia 2025 roku ukrywał się backdoor. Informacja szybko wybiła się na " />
+  <meta property="og:image" content="https://i.ytimg.com/vi/BP-6EHaJRFM/hqdefault.jpg" />
+  <meta property="og:url" content="https://marekpl2.github.io/signalpulse/posts/BP-6EHaJRFM.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Backdoor w kodzie narzędzia anacron od grudnia 2025 roku" />
+  <meta name="twitter:description" content="Na liście dyskusyjnej Openwall oss-security ujawniono, że w źródłowym kodzie anacrona, podstawowego narzędzia systemu Linux, od grudnia 2025 roku ukrywał się backdoor. Informacja szybko wybiła się na " />
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/BP-6EHaJRFM/hqdefault.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff5c35'/%3E%3Cpath d='M8 20l5-10 4 12 3-5h4' stroke='%230d0e11' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="../index.html" class="wordmark">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>SignalPulse</span>
+      </a>
+      <nav class="masthead-nav" aria-label="Controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="pl">PL</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <main class="container reader-view">
+    <div class="reader-layout">
+      <article class="reader-article">
+        
+    <div class="lang-block-pl">
+      <a href="../index.html" class="back-link">← Wszystkie opracowania</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>Backdoor w kodzie narzędzia anacron od grudnia 2025 roku</h1>
+      <div class="reader-byline">
+        <span>25.12.2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>Hacker News (openwall.com)</span>
+      </div>
+      <p class="reader-deck">Na liście dyskusyjnej Openwall oss-security ujawniono, że w źródłowym kodzie anacrona, podstawowego narzędzia systemu Linux, od grudnia 2025 roku ukrywał się backdoor. Informacja szybko wybiła się na Hacker News, na nowo rozbudzając obawy o bezpieczeństwo łańcucha dostaw w projektach open source.</p>
+      <div class="takeaways"><h2>Najważniejsze wnioski</h2><ul><li>Zgłoszenie na liście Openwall oss-security ujawniło backdoora obecnego w źródłowym repozytorium anacrona od grudnia 2025 roku.</li><li>Temat zdobył na Hacker News 678 punktów i 260 komentarzy, pokazując skalę zaniepokojenia w środowisku technologicznym.</li><li>Kompromitacja kodu źródłowego jest szczególnie groźna, bo aktualizacje i dalsze kompilacje opierają się właśnie na oryginale.</li></ul></div>
+      <section class="reader-section"><h2>Co się wydarzyło</h2><p>Na liście mailingowej Openwall oss-security opublikowano informację o backdoorze, który od grudnia 2025 roku znajdował się w kodzie źródłowym projektu anacron. To klasyczne, otwarte narzędzie systemu Linux, zaprojektowane do uruchamiania zaplanowanych zadań w tle na komputerach, które nie działają przez całą dobę. Doniesienie błyskawicznie odbiło się szerokim echem na Hacker News, osiągając 678 punktów i wywołując dyskusję na 260 komentarzy. Fakt, że problem dotknął programu działającego po cichu w tle, mocno poruszył społeczność open source.</p><p>W przeciwieństwie do popularnych frameworków czy głośnych usług sieciowych, rutynowe harmonogramy systemowe rzadko przyciągają uwagę audytorów. Właśnie ta niewidoczność sprawiła, że sprawa natychmiast stała się kolejnym punktem zapalnym w debacie o zaufaniu do łańcucha dostaw oprogramowania.</p></section><section class="reader-section"><h2>Jak to działa</h2><p>Anacron rozwiązuje prosty, lecz ważny problem: dba o to, aby cykliczne zadania systemowe wykonywały się również na maszynach regularnie wyłączanych, a nie tylko na serwerach pracujących bez przerwy. W ekosystemie open source pierwotny kod projektu, czyli tak zwany upstream, stanowi punkt wyjścia dla pakietów budowanych przez dystrybucje i kolejnych opiekunów. Gdy backdoor trafia bezpośrednio do tego źródła, może się rozprzestrzeniać bez potrzeby łamania zabezpieczeń serwerów dystrybucyjnych. Rutynowe aktualizacje i kompilacje sięgają najpierw do oryginału, przez co pojedyncza kompromitacja na początku łańcucha niesie ryzyko na szeroką skalę.</p></section><section class="reader-section"><h2>Co dalej</h2><p>Po nagłośnieniu sprawy na oss-security oraz forach technologicznych opiekunowie pakietów i administratorzy stają przed zadaniem sprawdzenia własnych kompilacji pod kątem zmian sięgających grudnia 2025 roku. Szeroko komentowane obecnie doniesienia skupiają się na samym fakcie obecności backdoora w kodzie źródłowym i dacie grudnia 2025 roku, bez wskazywania konkretnych łatek czy list podatnych wersji. W szerszej perspektywie incydent obnaża dysproporcję między tym, jak bardzo polegamy na cichych narzędziach systemowych, a tym, jak mało uwagi poświęca się ich regularnemu przeglądowi. Kluczowym wyzwaniem dla bezpieczeństwa open source pozostaje więc znalezienie sposobu na systematyczny audyt mało efektownych, ale fundamentalnych komponentów.</p></section>
+      <div class="why-callout"><strong>Dlaczego to ważne</strong><p>Współczesna infrastruktura opiera się na dziesiątkach niepozornych narzędzi, o których przypominamy sobie dopiero wtedy, gdy coś pójdzie nie tak. Backdoor w kodzie źródłowym linuksowego harmonogramu pokazuje, jak ryzykownym założeniem jest ślepe zaufanie do długo działającego oprogramowania open source.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Kopiuj link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/BP-6EHaJRFM" target="_blank" rel="noopener noreferrer">Otwórz na YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#linux</span><span class="tag-item">#anacron</span><span class="tag-item">#cybersecurity</span><span class="tag-item">#open-source</span><span class="tag-item">#supply-chain</span></div>
+    </div>
+        
+    <div class="lang-block-en">
+      <a href="../index.html" class="back-link">← All briefings</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>Backdoor Found Inside Core Linux Utility Anacron Since 2025</h1>
+      <div class="reader-byline">
+        <span>Dec 25, 2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>Hacker News (openwall.com)</span>
+      </div>
+      <p class="reader-deck">A security disclosure on Openwall&#x27;s oss-security mailing list reports that a backdoor has been hiding inside upstream anacron, a core Linux utility, since December 2025. The revelation quickly surged on Hacker News, reviving hard questions about how the industry monitors overlooked open-source software.</p>
+      <div class="takeaways"><h2>Key takeaways</h2><ul><li>A disclosure on Openwall&#x27;s oss-security mailing list flagged a backdoor in upstream anacron present since December 2025.</li><li>The story gained sharp traction on Hacker News with 678 points and 260 comments, reflecting broad concern over supply-chain security.</li><li>Compromising upstream code puts downstream builds and routine updates at risk because ecosystems trust the original source first.</li></ul></div>
+      <section class="reader-section"><h2>What Happened</h2><p>A report posted to the Openwall oss-security mailing list revealed that a backdoor has been present in upstream anacron since December 2025. Anacron is a long-standing open-source Linux utility designed to run scheduled background jobs on systems that do not stay powered on all day. The disclosure rapidly drew attention on Hacker News, climbing to 678 points and sparking 260 comments from developers and security watchers. Because the tool operates quietly in the background, the news struck a nerve across the open-source community.</p><p>Unlike high-profile frameworks or major web servers, routine system schedulers rarely draw close scrutiny once they appear stable. That lack of attention made the revelation an immediate flashpoint in ongoing debates about open-source supply-chain trust.</p></section><section class="reader-section"><h2>How It Works</h2><p>Anacron solves a practical scheduling problem by ensuring recurring background tasks still execute on computers that are periodically turned off, rather than assuming a machine runs continuously. In the open-source ecosystem, upstream repositories sit at the top of the distribution pipeline, supplying the original code that downstream maintainers build and ship. When a backdoor is planted directly in that upstream codebase, it does not need to breach individual distribution servers to travel further. Routine updates and downstream builds naturally pull from the original source first, turning a single overlooked compromise into a far-reaching security risk.</p></section><section class="reader-section"><h2>What Comes Next</h2><p>With the disclosure circulating on oss-security and dominating technical forums, downstream maintainers and system administrators face the task of inspecting builds and tracing exposure to upstream changes dating back to December 2025. At this stage, widely shared reports focus on the existence of the backdoor and its December 2025 origin rather than specific patches or affected version lists. Longer term, the incident underscores the gap between how heavily computing ecosystems rely on quiet utilities and how little scrutiny those tools typically receive. Finding a reliable way to continuously audit unglamorous, foundational software remains a central challenge for open-source security.</p></section>
+      <div class="why-callout"><strong>Why it matters</strong><p>Modern computing depends on countless quiet utilities that rarely make headlines until something goes wrong inside them. An upstream compromise in a core Linux scheduler exposes the fragility of assuming widely used, long-running open-source code is automatically safe.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Copy link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/BP-6EHaJRFM" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#linux</span><span class="tag-item">#anacron</span><span class="tag-item">#cybersecurity</span><span class="tag-item">#open-source</span><span class="tag-item">#supply-chain</span></div>
+    </div>
+      </article>
+
+      <aside class="reader-aside">
+        <div class="video-box">
+          <div class="player-frame" id="playerFrame">
+            <div class="lazy-poster" id="lazyPlayBtn" data-video-id="BP-6EHaJRFM" role="button" tabindex="0" aria-label="Play Short">
+              <img src="https://i.ytimg.com/vi/BP-6EHaJRFM/hqdefault.jpg" alt="Backdoor w kodzie narzędzia anacron od grudnia 2025 roku" />
+              <div class="media-play"><span class="play-disc"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+            </div>
+          </div>
+          <a class="btn btn-plain" style="width:100%;justify-content:center;" href="https://youtube.com/shorts/BP-6EHaJRFM" target="_blank" rel="noopener noreferrer">YouTube Shorts ↗</a>
+        </div>
+        <div class="source-box"><p class="kicker">SOURCE</p><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank" rel="noopener noreferrer">Hacker News (openwall.com) ↗</a></div>
+      </aside>
+    </div>
+
+    <section class="related-wrap"><p class="kicker lang-block-pl">Czytaj też</p><p class="kicker lang-block-en">Keep reading</p><div class="related-grid">
+        <a class="story-card" href="qG92woUNd-g.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/qG92woUNd-g/hqdefault.jpg" alt="Why Dune: Part Three Makes Villeneuve&#x27;s Trilogy Today&#x27;s Star Wars" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">SPACE</span></div>
+          <h3 class="lang-block-pl">Trzecia część Diuny potwierdza: to Gwiezdne wojny naszych czasów</h3>
+          <h3 class="lang-block-en">Why Dune: Part Three Makes Villeneuve&#x27;s Trilogy Today&#x27;s Star Wars</h3>
+          <div class="card-foot"><span>Latest from Space.com</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="m1sc7hx86g4.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/m1sc7hx86g4/hqdefault.jpg" alt="Nvidia Enters the Frontier AI Model Race and Rethinks Chip Sales" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">AI</span></div>
+          <h3 class="lang-block-pl">Nvidia wchodzi w modele AI i zmienia zasady sprzedaży chipów</h3>
+          <h3 class="lang-block-en">Nvidia Enters the Frontier AI Model Race and Rethinks Chip Sales</h3>
+          <div class="card-foot"><span>Hacker News (vectorwire.ai)</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="_YOdji5PqQ8.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/_YOdji5PqQ8/hqdefault.jpg" alt="Shellvetica Packs an Entire Portable Operating System Inside a Font" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">CURIOSITIES</span></div>
+          <h3 class="lang-block-pl">Shellvetica zamyka przenośny system operacyjny wewnątrz zwykłego pliku czcionki</h3>
+          <h3 class="lang-block-en">Shellvetica Packs an Entire Portable Operating System Inside a Font</h3>
+          <div class="card-foot"><span>Hacker News (eieio.games)</span><span class="card-arrow">→</span></div>
+        </a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="wordmark footer-mark"><span class="wordmark-dot" aria-hidden="true"></span><span>SignalPulse</span></div>
+      <div class="footer-right"><a href="../index.html" class="footer-link">Home</a><span class="footer-sep">·</span><a href="../sitemap.xml" class="footer-link">Sitemap</a></div>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="../assets/app.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d2834ae72044fe58a0d1551c13438c6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-25T09:02:54.397518+00:00",
-  "count": 13,
+  "updated_at": "2026-12-25T18:03:18.829552+00:00",
+  "count": 14,
   "articles": [
+    {
+      "youtube_video_id": "BP-6EHaJRFM",
+      "category": "TECH",
+      "published_at": "2026-12-25T18:02:53.658158+00:00",
+      "source_name": "Hacker News (openwall.com)",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "tags": [
+        "linux",
+        "anacron",
+        "cybersecurity",
+        "open-source",
+        "supply-chain"
+      ],
+      "en": {
+        "title": "Backdoor Found Inside Core Linux Utility Anacron Since 2025",
+        "summary": "A security disclosure on Openwall's oss-security mailing list reports that a backdoor has been hiding inside upstream anacron, a core Linux utility, since December 2025. The revelation quickly surged on Hacker News, reviving hard questions about how the industry monitors overlooked open-source software.",
+        "read_minutes": 3,
+        "takeaways": [
+          "A disclosure on Openwall's oss-security mailing list flagged a backdoor in upstream anacron present since December 2025.",
+          "The story gained sharp traction on Hacker News with 678 points and 260 comments, reflecting broad concern over supply-chain security.",
+          "Compromising upstream code puts downstream builds and routine updates at risk because ecosystems trust the original source first."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "A report posted to the Openwall oss-security mailing list revealed that a backdoor has been present in upstream anacron since December 2025. Anacron is a long-standing open-source Linux utility designed to run scheduled background jobs on systems that do not stay powered on all day. The disclosure rapidly drew attention on Hacker News, climbing to 678 points and sparking 260 comments from developers and security watchers. Because the tool operates quietly in the background, the news struck a nerve across the open-source community.",
+              "Unlike high-profile frameworks or major web servers, routine system schedulers rarely draw close scrutiny once they appear stable. That lack of attention made the revelation an immediate flashpoint in ongoing debates about open-source supply-chain trust."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Anacron solves a practical scheduling problem by ensuring recurring background tasks still execute on computers that are periodically turned off, rather than assuming a machine runs continuously. In the open-source ecosystem, upstream repositories sit at the top of the distribution pipeline, supplying the original code that downstream maintainers build and ship. When a backdoor is planted directly in that upstream codebase, it does not need to breach individual distribution servers to travel further. Routine updates and downstream builds naturally pull from the original source first, turning a single overlooked compromise into a far-reaching security risk."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "With the disclosure circulating on oss-security and dominating technical forums, downstream maintainers and system administrators face the task of inspecting builds and tracing exposure to upstream changes dating back to December 2025. At this stage, widely shared reports focus on the existence of the backdoor and its December 2025 origin rather than specific patches or affected version lists. Longer term, the incident underscores the gap between how heavily computing ecosystems rely on quiet utilities and how little scrutiny those tools typically receive. Finding a reliable way to continuously audit unglamorous, foundational software remains a central challenge for open-source security."
+            ]
+          }
+        ],
+        "why_it_matters": "Modern computing depends on countless quiet utilities that rarely make headlines until something goes wrong inside them. An upstream compromise in a core Linux scheduler exposes the fragility of assuming widely used, long-running open-source code is automatically safe."
+      },
+      "pl": {
+        "title": "Backdoor w kodzie narzędzia anacron od grudnia 2025 roku",
+        "summary": "Na liście dyskusyjnej Openwall oss-security ujawniono, że w źródłowym kodzie anacrona, podstawowego narzędzia systemu Linux, od grudnia 2025 roku ukrywał się backdoor. Informacja szybko wybiła się na Hacker News, na nowo rozbudzając obawy o bezpieczeństwo łańcucha dostaw w projektach open source.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Zgłoszenie na liście Openwall oss-security ujawniło backdoora obecnego w źródłowym repozytorium anacrona od grudnia 2025 roku.",
+          "Temat zdobył na Hacker News 678 punktów i 260 komentarzy, pokazując skalę zaniepokojenia w środowisku technologicznym.",
+          "Kompromitacja kodu źródłowego jest szczególnie groźna, bo aktualizacje i dalsze kompilacje opierają się właśnie na oryginale."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Na liście mailingowej Openwall oss-security opublikowano informację o backdoorze, który od grudnia 2025 roku znajdował się w kodzie źródłowym projektu anacron. To klasyczne, otwarte narzędzie systemu Linux, zaprojektowane do uruchamiania zaplanowanych zadań w tle na komputerach, które nie działają przez całą dobę. Doniesienie błyskawicznie odbiło się szerokim echem na Hacker News, osiągając 678 punktów i wywołując dyskusję na 260 komentarzy. Fakt, że problem dotknął programu działającego po cichu w tle, mocno poruszył społeczność open source.",
+              "W przeciwieństwie do popularnych frameworków czy głośnych usług sieciowych, rutynowe harmonogramy systemowe rzadko przyciągają uwagę audytorów. Właśnie ta niewidoczność sprawiła, że sprawa natychmiast stała się kolejnym punktem zapalnym w debacie o zaufaniu do łańcucha dostaw oprogramowania."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Anacron rozwiązuje prosty, lecz ważny problem: dba o to, aby cykliczne zadania systemowe wykonywały się również na maszynach regularnie wyłączanych, a nie tylko na serwerach pracujących bez przerwy. W ekosystemie open source pierwotny kod projektu, czyli tak zwany upstream, stanowi punkt wyjścia dla pakietów budowanych przez dystrybucje i kolejnych opiekunów. Gdy backdoor trafia bezpośrednio do tego źródła, może się rozprzestrzeniać bez potrzeby łamania zabezpieczeń serwerów dystrybucyjnych. Rutynowe aktualizacje i kompilacje sięgają najpierw do oryginału, przez co pojedyncza kompromitacja na początku łańcucha niesie ryzyko na szeroką skalę."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Po nagłośnieniu sprawy na oss-security oraz forach technologicznych opiekunowie pakietów i administratorzy stają przed zadaniem sprawdzenia własnych kompilacji pod kątem zmian sięgających grudnia 2025 roku. Szeroko komentowane obecnie doniesienia skupiają się na samym fakcie obecności backdoora w kodzie źródłowym i dacie grudnia 2025 roku, bez wskazywania konkretnych łatek czy list podatnych wersji. W szerszej perspektywie incydent obnaża dysproporcję między tym, jak bardzo polegamy na cichych narzędziach systemowych, a tym, jak mało uwagi poświęca się ich regularnemu przeglądowi. Kluczowym wyzwaniem dla bezpieczeństwa open source pozostaje więc znalezienie sposobu na systematyczny audyt mało efektownych, ale fundamentalnych komponentów."
+            ]
+          }
+        ],
+        "why_it_matters": "Współczesna infrastruktura opiera się na dziesiątkach niepozornych narzędzi, o których przypominamy sobie dopiero wtedy, gdy coś pójdzie nie tak. Backdoor w kodzie źródłowym linuksowego harmonogramu pokazuje, jak ryzykownym założeniem jest ślepe zaufanie do długo działającego oprogramowania open source."
+      }
+    },
     {
       "youtube_video_id": "qG92woUNd-g",
       "category": "SPACE",
