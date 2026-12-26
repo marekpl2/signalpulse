@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-26T09:03:13.433517+00:00",
-  "count": 15,
+  "updated_at": "2026-12-26T18:03:07.735040+00:00",
+  "count": 16,
   "articles": [
+    {
+      "youtube_video_id": "If97I6pobjg",
+      "category": "AI",
+      "published_at": "2026-12-26T18:02:46.692399+00:00",
+      "source_name": "Hacker News (docs.inference.coop)",
+      "source_url": "https://docs.inference.coop/",
+      "tags": [
+        "AI",
+        "Inference Cooperative",
+        "Open Governance",
+        "Developer Tools",
+        "API Infrastructure"
+      ],
+      "en": {
+        "title": "Inference Cooperative Opens Its Blueprint for Member-Owned AI Access",
+        "summary": "Inference Cooperative has surfaced on Hacker News with public, member-readable documentation detailing how to join and use its AI inference service. By placing its model catalogue, API guides, and governance policies side by side, the project frames transparency and shared oversight as core infrastructure.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Public, member-readable documentation covers onboarding, day-to-day usage, the model catalogue, and practical API access in one place.",
+          "Governance rules and operating policies live directly alongside technical guides rather than being buried in separate legal pages.",
+          "The cooperative model invites developers to weigh shared ownership and inspectable rules against the convenience of major commercial AI platforms."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Inference Cooperative drew attention on Hacker News after sharing its member-readable documentation at docs.inference.coop. Rather than presenting a glossy marketing page backed by opaque terms, the site lays out the operational blueprint of the service directly in the open. Visitors can read through how to become a member, how the service is used, and what sits in its model catalogue. By keeping the documentation accessible and straightforward, the project signals that clarity matters before anyone writes a single line of integration code.",
+              "Equally notable is how the documentation balances technical instructions with institutional rules. Guides for using the API sit alongside written governance frameworks and service policies. That editorial choice treats accountability as a first-class feature rather than an afterthought handled exclusively by lawyers."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "The documentation is structured around the practical path a developer or organization takes to adopt the service. First, it explains how prospective participants join the cooperative and begin using its shared inference infrastructure. From there, it connects readers directly to the model catalogue and API access guides so the technical interface can be evaluated upfront. Presenting governance and policies within the same workspace lets members inspect both how requests are handled technically and how decisions about the service are made."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "For developers weary of sudden policy shifts and opaque terms from large AI providers, a cooperative inference service offers an intriguing alternative. Still, turning transparent documentation into durable adoption depends on practical execution, including reliability, model breadth, and smooth day-to-day governance as membership grows. Smaller cooperative efforts often face harder trade-offs around compute capacity and maintenance than well-funded tech giants. Whether developers ultimately choose shared governance over hyperscale convenience will test how much the ecosystem truly values community-run AI infrastructure."
+            ]
+          }
+        ],
+        "why_it_matters": "As AI models become essential software infrastructure, developers increasingly care not just about API performance but also about who controls the rules. Putting technical access and cooperative governance under one roof shows that trust in AI services can be designed into their public blueprint."
+      },
+      "pl": {
+        "title": "Inference Cooperative publikuje jawną dokumentację spółdzielczego dostępu do AI",
+        "summary": "Projekt Inference Cooperative zwrócił uwagę społeczności Hacker News dzięki przystępnej dokumentacji, która otwarcie opisuje zasady dołączenia do usługi i korzystania z niej. Zestawiając katalog modeli, przewodniki po API oraz zasady zarządzania w jednym miejscu, inicjatywa traktuje przejrzystość jako fundament infrastruktury AI.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Przystępna dokumentacja zbiera w jednym miejscu zasady dołączenia, obsługi usługi, katalog modeli oraz praktyczne instrukcje dostępu przez API.",
+          "Regulaminy, polityki i reguły zarządzania znajdują się tuż obok dokumentacji technicznej, zamiast znikać w osobnych zakładkach prawnych.",
+          "Spółdzielczy model stawia przed programistami pytanie, czy wspólna kontrola i jasne zasady są ważniejsze niż wygoda dużych platform chmurowych."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Inicjatywa Inference Cooperative pojawiła się w centrum uwagi na Hacker News za sprawą publicznej dokumentacji dostępnej pod adresem docs.inference.coop. Zamiast klasycznej strony marketingowej z niejasnymi warunkami, projekt wykłada zasady działania usługi wprost i w sposób zrozumiały dla członków. Czytelnicy mogą sprawdzić, jak przystąpić do spółdzielni, jak korzystać z serwisu i jak prezentuje się jego katalog modeli. Taka otwartość pozwala ocenić charakter platformy jeszcze przed rozpoczęciem integracji technicznej.",
+              "Uwagę zwraca przede wszystkim to, jak płynnie połączono kwestie inżynieryjne z organizacyjnymi. Wskazówki dotyczące dostępu do API sąsiadują bezpośrednio z dokumentami opisującymi polityki serwisu i model zarządzania. Dzięki temu zaufanie i odpowiedzialność przestają być prawnym dodatkiem na marginesie, a stają się integralną częścią produktu."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Układ dokumentacji prowadzi dewelopera dokładnie tą ścieżką, jaką przechodzi nowy uczestnik usługi. Na początku wyjaśniono procedurę dołączenia do spółdzielni oraz podstawy korzystania ze wspólnej infrastruktury do uruchamiania modeli. Następnie dokumentacja przechodzi do katalogu dostępnych modeli i praktycznego dostępu przez API, ułatwiając ocenę strony technicznej. Umieszczenie zasad zarządzania i polityk w tym samym miejscu sprawia, że użytkownik może równolegle sprawdzić, jak działa system oraz kto i według jakich reguł podejmuje decyzje."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Dla programistów zmęczonych nagłymi zmianami regulaminów u technologicznych gigantów spółdzielczy model dostępu do AI może być interesującą alternatywą. O realnym powodzeniu takiej inicjatywy nie zdecyduje jednak sama przejrzystość opisu, lecz codzienna niezawodność usługi, jakość oferty i sprawne zarządzanie w miarę napływu nowych członków. Mniejsze projekty spółdzielcze muszą mierzyć się z ostrzejszymi ograniczeniami zasobów obliczeniowych i utrzymania niż wielkie koncerny. Odpowiedź na pytanie, czy rynek wybierze współwłasność zamiast skali dużych platform, pokaże, jak silna jest dziś potrzeba niezależnej infrastruktury AI."
+            ]
+          }
+        ],
+        "why_it_matters": "W miarę jak modele AI stają się kluczowym elementem oprogramowania, dla twórców coraz bardziej liczy się nie tylko wydajność API, lecz także kontrola nad regułami gry. Połączenie dokumentacji technicznej z jawnym modelem zarządzania dowodzi, że zaufanie do usług AI można projektować od podstaw."
+      }
+    },
     {
       "youtube_video_id": "L7XeWAVEe1Y",
       "category": "CURIOSITIES",
