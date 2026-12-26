@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-25T18:03:18.829552+00:00",
-  "count": 14,
+  "updated_at": "2026-12-26T09:03:13.433517+00:00",
+  "count": 15,
   "articles": [
+    {
+      "youtube_video_id": "L7XeWAVEe1Y",
+      "category": "CURIOSITIES",
+      "published_at": "2026-12-26T09:02:54.660100+00:00",
+      "source_name": "Hacker News (freenet.org)",
+      "source_url": "https://freenet.org/about/news/freenet-1-0/",
+      "tags": [
+        "decentralization",
+        "freenet",
+        "internet",
+        "peer-to-peer",
+        "web"
+      ],
+      "en": {
+        "title": "Freenet 1.0 Launches a Decentralized Alternative to the Web",
+        "summary": "Freenet 1.0 has arrived, positioning itself as a decentralized replacement for the conventional World Wide Web. By shifting hosting duties from central data centers to the computers of its users, the release challenges how online content is stored, served, and kept alive.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Freenet 1.0 replaces centralized website hosting with a network collectively powered by user computers.",
+          "Without a single owner or master switch, the system is designed to avoid single points of failure.",
+          "Broader adoption will depend on whether everyday users trust shared infrastructure and accept its practical trade-offs."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Freenet 1.0 has launched, drawing attention across the tech community after surfacing on Hacker News. The project presents itself as a decentralized replacement for the World Wide Web, aiming to free websites and online services from dependence on centralized infrastructure. Instead of relying on a handful of major cloud providers and data centers, Freenet distributes the responsibility of keeping the network running across the computers of the people who use it.",
+              "This release directly responds to a familiar fragility of the modern internet, where pulling the plug on one central server can knock out an entire corner of the web. By design, Freenet eliminates both a single owner and a central shutoff switch."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Traditional websites live on centralized servers managed by a small number of hosting providers, which act as gatekeepers and potential failure points. Freenet flips that architecture by turning participants' everyday computers into the backbone of the network. Rather than requesting pages from a single data center, users collectively host and share the load needed to keep information accessible online. Because no single machine or authority controls the whole system, taking one participant offline does not shut down the network."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "The launch raises a central question for everyday internet users: whether people are willing to rely on a web hosted collectively rather than by established companies. Moving from a notable milestone to a mainstream alternative requires overcoming real hurdles in performance, ease of use, and trust in shared resources. It also highlights an ongoing tension between resilience against outages or central control and the convenience that centralized platforms currently provide. Even if traditional web hosting remains dominant for now, Freenet 1.0 adds fresh momentum to the broader effort to rethink how the internet is built."
+            ]
+          }
+        ],
+        "why_it_matters": "Most of the modern web depends on infrastructure concentrated in the hands of a few providers, making outages and centralized control persistent risks. Freenet 1.0 offers a concrete test of whether user-powered networks can deliver a more resilient and ownerless alternative to the conventional internet."
+      },
+      "pl": {
+        "title": "Freenet 1.0 startuje jako zdecentralizowana alternatywa dla dzisiejszego internetu",
+        "summary": "Premiera Freenet 1.0 wprowadza zdecentralizowaną alternatywę dla klasycznej sieci WWW, w której hosting przejmują komputery samych użytkowników. Zamiast polegać na centralnych serwerowniach kontrolowanych przez garstkę dostawców, projekt stawia na współdzieloną sieć bez jednego właściciela i głównego wyłącznika.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Freenet 1.0 zastępuje centralne serwery siecią utrzymywaną wspólnie przez komputery użytkowników.",
+          "Brak jednego właściciela i centralnego wyłącznika ma ograniczać ryzyko awarii pojedynczego punktu sieci.",
+          "O skali sukcesu zdecyduje zaufanie użytkowników do współdzielonej infrastruktury oraz jej codzienna wygoda."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Freenet 1.0 ujrzał światło dzienne i szybko przyciągnął uwagę branży technologicznej, trafiając między innymi na Hacker News. Projekt pozycjonuje się jako zdecentralizowana alternatywa dla klasycznej sieci WWW, zaprojektowana bez oparcia na centralnej infrastrukturze. Zamiast polegać na kilku dużych dostawcach chmury i centrach danych, Freenet przenosi ciężar utrzymywania sieci na komputery jej użytkowników.",
+              "Wydanie odpowiada na jedną z największych słabości współczesnego internetu, w którym wyłączenie jednego centralnego serwera potrafi odciąć od sieci cały jego fragment. W nowym modelu nie ma ani jednego właściciela, ani jednego przycisku pozwalającego wyłączyć całość."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Tradycyjne strony internetowe działają na centralnych serwerach zarządzanych przez wąską grupę firm hostingowych, które pełnią rolę strażników dostępu i potencjalnych punktów awarii. Freenet odwraca ten układ, zamieniając zwykłe komputery uczestników w fundament całej infrastruktury. Zamiast pobierać treści z pojedynczej serwerowni, użytkownicy wspólnie je przechowują i dzielą między sobą obciążenie potrzebne do utrzymania sieci w ruchu. Ponieważ żaden pojedynczy komputer ani podmiot nie kontroluje całości, zniknięcie jednego węzła nie zatrzymuje działania systemu."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Premiera stawia przed internautami kluczowe pytanie: czy są gotowi zaufać sieci współtworzonej przez wszystkich, zamiast sprawdzonych rozwiązań wielkich firm. Przejście od technologicznej premiery do powszechnego standardu będzie wymagało rozwiązania praktycznych wyzwań związanych z wydajnością, wygodą obsługi i zaufaniem do współdzielonych zasobów. Projekt dobrze obrazuje też napięcie między odpornością na awarie i centralną kontrolę a prostotą, którą dziś oferują scentralizowane platformy. Choć klasyczny hosting na razie pozostaje fundamentem internetu, Freenet 1.0 nadaje nowy impet próbom zaprojektowania sieci na zupełnie nowych zasadach."
+            ]
+          }
+        ],
+        "why_it_matters": "Współczesny internet w ogromnym stopniu opiera się na infrastrukturze skupionej w rękach kilku dostawców, co zwiększa wrażliwość na awarie i centralną kontrolę. Freenet 1.0 staje się praktycznym testem tego, czy sieć napędzana przez użytkowników może stworzyć bardziej odporną alternatywę dla tradycyjnego WWW."
+      }
+    },
     {
       "youtube_video_id": "BP-6EHaJRFM",
       "category": "TECH",
