@@ -1,0 +1,78 @@
+{
+  "youtube_video_id": "QPL87vB6nqM",
+  "category": "TECH",
+  "published_at": "2026-12-27T18:02:43.016773+00:00",
+  "source_name": "Hacker News (asahilinux.org)",
+  "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "tags": [
+    "Asahi Linux",
+    "Linux 7.4",
+    "Apple Silicon",
+    "Open Source",
+    "Hacker News"
+  ],
+  "en": {
+    "title": "Asahi Linux Releases Linux 7.4 Progress Report for Apple Silicon",
+    "summary": "Asahi Linux has published its Linux 7.4 progress report, drawing strong interest on Hacker News with 313 points and 131 comments. The milestone underscores ongoing reverse-engineering work aimed at running native, open-source Linux on Apple Silicon Macs.",
+    "read_minutes": 3,
+    "takeaways": [
+      "Asahi Linux published its Linux 7.4 progress report on asahilinux.org, reaching 313 points and 131 comments on Hacker News.",
+      "Supporting native Linux on Apple Silicon relies on continuous reverse engineering because Apple hardware is designed around a tightly integrated, proprietary ecosystem.",
+      "Active developer discussion around the update reflects sustained demand for open-source desktop control on modern laptop hardware."
+    ],
+    "sections": [
+      {
+        "heading": "What Happened",
+        "paragraphs": [
+          "The Asahi Linux project published its Linux 7.4 progress report on its official site, immediately catching the attention of engineers and open-source enthusiasts on Hacker News. The submission climbed to 313 points and sparked 131 comments as readers zoomed in on the latest project milestone. The strong response highlights how closely the developer community tracks each step toward mature Linux support on Mac hardware.",
+          "For many developers, the update represents more than routine kernel maintenance. It signals continued momentum for an independent effort working to turn sleek, modern Apple laptops into genuinely open computing platforms."
+        ]
+      },
+      {
+        "heading": "How It Works",
+        "paragraphs": [
+          "Apple Silicon Macs pair custom ARM-based processors with tightly coupled, undocumented hardware components built primarily for macOS. To bring native Linux to these machines without running inside a virtual machine, Asahi Linux contributors systematically study hardware behavior through reverse engineering. Those findings are then translated into Linux kernel drivers and platform support that work with standard open-source software stacks. Because each kernel release introduces new plumbing and fixes across the ecosystem, periodic progress reports document how those reverse-engineered pieces align with mainline Linux."
+        ]
+      },
+      {
+        "heading": "What Comes Next",
+        "paragraphs": [
+          "Interest in the Linux 7.4 report shows that developers remain eager for a viable, daily-driver alternative to locked-down desktop ecosystems. Even so, keeping pace with proprietary hardware demands relentless engineering effort, meaning prospective switchers still have to weigh open-source freedom against the polished integration of macOS. As subsequent progress reports arrive, the key measure for users will be whether native Linux support feels complete enough to justify leaving Apple's default operating system behind."
+        ]
+      }
+    ],
+    "why_it_matters": "Asahi Linux gives users a rare path to full software ownership on some of today's most capable consumer laptops. Every milestone strengthens open-source independence on modern hardware and keeps competitive pressure on closed operating system ecosystems."
+  },
+  "pl": {
+    "title": "Asahi Linux publikuje raport Linux 7.4 dla komputerów Apple Silicon",
+    "summary": "Projekt Asahi Linux opublikował raport z postępów dotyczący jądra Linux 7.4, który szybko przyciągnął uwagę społeczności Hacker News, zdobywając 313 punktów i 131 komentarzy. Kolejny kamień milowy potwierdza niesłabnący postęp żmudnej inżynierii wstecznej, umożliwiającej uruchamianie natywnego Linuksa na laptopach z procesorami Apple Silicon.",
+    "read_minutes": 3,
+    "takeaways": [
+      "Raport z postępów Asahi Linux dla wydania Linux 7.4 osiągnął na Hacker News 313 punktów i wywołał dyskusję liczącą 131 komentarzy.",
+      "Natywne uruchamianie Linuksa na komputerach Apple Silicon wymaga nieustannej inżynierii wstecznej zamkniętych rozwiązań sprzętowych Apple.",
+      "Duże zainteresowanie publikacją pokazuje, że programiści wciąż szukają otwartej alternatywy dla silnie kontrolowanych systemów operacyjnych na nowoczesnych laptopach."
+    ],
+    "sections": [
+      {
+        "heading": "Co się wydarzyło",
+        "paragraphs": [
+          "Zespół Asahi Linux opublikował na swojej stronie raport z postępów związany z jądrem Linux 7.4, natychmiast przyciągając uwagę programistów i entuzjastów otwartego oprogramowania na Hacker News. Wpis zdobył 313 punktów i wywołał 131 komentarzy, potwierdzając, jak uważnie środowisko śledzi kolejne etapy rozwoju projektu. Skala reakcji społeczności dowodzi, że droga do dojrzałego Linuksa na Makach wciąż budzi duże emocje.",
+          "Dla wielu użytkowników nie jest to kolejna rutynowa aktualizacja jądra. To sygnał, że niezależny projekt konsekwentnie dąży do zapewnienia pełnej kontroli nad oprogramowaniem na dopracowanym, nowoczesnym sprzęcie Apple."
+        ]
+      },
+      {
+        "heading": "Jak to działa",
+        "paragraphs": [
+          "Komputery z układami Apple Silicon łączą autorskie procesory oparte na architekturze ARM z silnie zintegrowanymi podzespołami zaprojektowanymi głównie z myślą o macOS. Aby uruchamiać na nich Linuksa natywnie, bez pośrednictwa maszyny wirtualnej, twórcy Asahi Linux metodą inżynierii wstecznej badają sposób działania nieudokumentowanego sprzętu. Zdobyta w ten sposób wiedza trafia następnie do sterowników i komponentów jądra Linux, współpracujących ze standardowym środowiskiem open source. Ponieważ każde kolejne wydanie jądra porządkuje i rozwija fundamenty systemu, regularne raporty pokazują, jak postępuje integracja tych rozwiązań z głównym nurtem Linuksa."
+        ]
+      },
+      {
+        "heading": "Co dalej",
+        "paragraphs": [
+          "Dyskusja wokół raportu Linux 7.4 potwierdza, że deweloperzy wciąż wypatrują w pełni użytecznej alternatywy dla zamkniętych ekosystemów desktopowych. Utrzymanie tempa prac nad własnościowym sprzętem wymaga jednak ogromnego nakładu pracy inżynierskiej, dlatego przed przesiadką użytkownicy nadal muszą zdecydować, czy wyżej cenią swobodę open source, czy dopracowaną integrację z macOS. Z kolejnymi raportami kluczowym pytaniem pozostanie to, kiedy natywny Linux na Makach będzie wystarczająco dojrzały, by na stałe zastąpić domyślny system Apple."
+        ]
+      }
+    ],
+    "why_it_matters": "Asahi Linux daje użytkownikom rzadką szansę na pełną kontrolę nad oprogramowaniem w jednych z najlepiej wykonanych laptopów na rynku. Każdy taki kamień milowy wzmacnia niezależność ekosystemu open source i przypomina, że nowoczesny sprzęt nie musi być skazany na jeden zamknięty system."
+  }
+}
