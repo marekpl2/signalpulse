@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark" data-page-lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem — SignalPulse</title>
+  <meta name="description" content="Popularny artykuł serwisu Unix Digest na Hacker News ostrzega, że publiczny dostęp do kodu źródłowego nie gwarantuje bezpieczeństwa projektów tworzonych metodą vibe coding. Dyskusja, która zebrała 148" />
+  <link rel="canonical" href="https://marekpl2.github.io/signalpulse/posts/ZFBmHTtVN4c.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SignalPulse" />
+  <meta property="og:title" content="Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem" />
+  <meta property="og:description" content="Popularny artykuł serwisu Unix Digest na Hacker News ostrzega, że publiczny dostęp do kodu źródłowego nie gwarantuje bezpieczeństwa projektów tworzonych metodą vibe coding. Dyskusja, która zebrała 148" />
+  <meta property="og:image" content="https://i.ytimg.com/vi/ZFBmHTtVN4c/hqdefault.jpg" />
+  <meta property="og:url" content="https://marekpl2.github.io/signalpulse/posts/ZFBmHTtVN4c.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem" />
+  <meta name="twitter:description" content="Popularny artykuł serwisu Unix Digest na Hacker News ostrzega, że publiczny dostęp do kodu źródłowego nie gwarantuje bezpieczeństwa projektów tworzonych metodą vibe coding. Dyskusja, która zebrała 148" />
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/ZFBmHTtVN4c/hqdefault.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff5c35'/%3E%3Cpath d='M8 20l5-10 4 12 3-5h4' stroke='%230d0e11' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="../index.html" class="wordmark">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>SignalPulse</span>
+      </a>
+      <nav class="masthead-nav" aria-label="Controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="pl">PL</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <main class="container reader-view">
+    <div class="reader-layout">
+      <article class="reader-article">
+        
+    <div class="lang-block-pl">
+      <a href="../index.html" class="back-link">← Wszystkie opracowania</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem</h1>
+      <div class="reader-byline">
+        <span>29.12.2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>Hacker News (unixdigest.com)</span>
+      </div>
+      <p class="reader-deck">Popularny artykuł serwisu Unix Digest na Hacker News ostrzega, że publiczny dostęp do kodu źródłowego nie gwarantuje bezpieczeństwa projektów tworzonych metodą vibe coding. Dyskusja, która zebrała 148 punktów i 114 komentarzy, pokazuje, jak oprogramowanie generowane przez AI podważa tradycyjne rozumienie zaufania w świecie open source.</p>
+      <div class="takeaways"><h2>Najważniejsze wnioski</h2><ul><li>Sama jawność repozytorium nie chroni użytkownika, jeśli autor projektu opiera się na AI i sam nie rozumie w pełni działania swojego kodu.</li><li>Ukryte błędy, krucha logika i ryzykowne skróty mogą łatwo umknąć uwadze zmęczonych recenzentów przeglądających obszerny kod.</li><li>Wątek na Hacker News ze 148 punktami i 114 komentarzami pokazuje rosnącą ostrożność wobec uruchamiania takich narzędzi na własnych komputerach.</li></ul></div>
+      <section class="reader-section"><h2>Co się wydarzyło</h2><p>Artykuł opublikowany na łamach Unix Digest wywołał żywą dyskusję na Hacker News dzięki ostrzeżeniu dotyczącemu projektów typu vibe coding. Jego teza jest jednoznaczna: udostępnienie kodu w modelu open source nie oznacza automatycznie, że można mu zaufać. Wpis zdobył 148 punktów i 114 komentarzy, stając się punktem wyjścia do szerszej debaty o tym, jak dziś weryfikować pobierane narzędzia.</p><p>Przez lata otwarte repozytoria dawały poczucie bezpieczeństwa, ponieważ każdy mógł zajrzeć do każdej linijki programu. Społeczność zwraca jednak uwagę, że ta zasada traci moc, gdy twórca publikuje kod generowany przez AI, którego sam nie potrafi dokładnie prześledzić.</p></section><section class="reader-section"><h2>Jak to działa</h2><p>Zaufanie do tradycyjnego open source opiera się na dwóch filarach: autorze świadomie zarządzającym architekturą oraz osobach z zewnątrz gotowych kontrolować wprowadzane zmiany. Vibe coding osłabia pierwszy z nich, ponieważ modele AI potrafią błyskawicznie zbudować cały projekt na podstawie ogólnych poleceń, wyprzedzając realną zdolność człowieka do jego weryfikacji. Choć pliki źródłowe nadal pozostają jawne, dokładna analiza dużych ilości maszynowo napisanej logiki jest dla recenzentów żmudna i wyczerpująca. W efekcie ukryte błędy, kruche rozwiązania i ryzykowne uproszczenia mogą pozostać niezauważone mimo pozorów pełnej przejrzystości.</p></section><section class="reader-section"><h2>Co dalej</h2><p>Programiści mogą coraz częściej traktować otwarty kod nie jako dowód jakości, lecz jako materiał wymagający sceptycznej weryfikacji. Bezpieczne podejście do nowych narzędzi będzie prawdopodobnie wymagać ostrzejszych nawyków, takich jak dokładniejsza ocena aktywnej opieki nad projektem czy ostrożniejsze uruchamianie nieznanych programów. Dopóki procesy audytu nie nadążą za tempem generowania kodu przez AI, użytkownicy muszą sami uważniej decydować, co trafia na ich maszyny.</p></section>
+      <div class="why-callout"><strong>Dlaczego to ważne</strong><p>Gdy sztuczna inteligencja radykalnie ułatwia publikowanie działającego oprogramowania, ilość otwartego kodu zaczyna przerastać ludzkie możliwości jego rzetelnego sprawdzenia. Nowe spojrzenie na zaufanie w open source pomaga uniknąć mylenia samej dostępności plików z rzeczywistym bezpieczeństwem i trwałością projektu.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Kopiuj link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/ZFBmHTtVN4c" target="_blank" rel="noopener noreferrer">Otwórz na YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#open-source</span><span class="tag-item">#vibe-coding</span><span class="tag-item">#ai</span><span class="tag-item">#cybersecurity</span><span class="tag-item">#hacker-news</span></div>
+    </div>
+        
+    <div class="lang-block-en">
+      <a href="../index.html" class="back-link">← All briefings</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>Why Open Source Cannot Automatically Guarantee Safe Vibe Coded Software</h1>
+      <div class="reader-byline">
+        <span>Dec 29, 2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>Hacker News (unixdigest.com)</span>
+      </div>
+      <p class="reader-deck">A widely discussed article from Unix Digest on Hacker News warns developers not to trust vibe coded projects simply because their source code is public. The post sparked debate after gaining 148 points and 114 comments, highlighting how AI-generated software complicates long-standing assumptions about open source transparency.</p>
+      <div class="takeaways"><h2>Key takeaways</h2><ul><li>Open source visibility does not automatically ensure safety when a project author relies on AI without deeply understanding the code.</li><li>Hidden bugs, fragile logic, and risky shortcuts can remain overlooked inside public repositories that reviewers lack the capacity to audit closely.</li><li>The Hacker News discussion, drawing 148 points and 114 comments, reflects growing skepticism around blindly running AI-built tools locally.</li></ul></div>
+      <section class="reader-section"><h2>What Happened</h2><p>An article published on Unix Digest caught the attention of the developer community on Hacker News with a blunt warning about vibe coded projects. The piece argues that publishing AI-generated code under an open source license does not make it trustworthy by default. With 148 points and 114 comments, the thread quickly turned into a broader conversation about how developers evaluate software they download and run.</p><p>For years, public repositories carried an implicit sense of accountability because outsiders could inspect every line. The discussion underscores a growing worry that this assumption no longer holds when creators ship code they barely understand themselves.</p></section><section class="reader-section"><h2>How It Works</h2><p>Traditional open source trust relies on two overlapping checks: an author who understands the codebase well enough to maintain it, and a community willing to review changes. Vibe coding disrupts the first check by letting AI models generate entire projects from high-level prompts, often faster than a human can rigorously verify them. While every file still sits openly in a repository, reading through large volumes of unfamiliar machine-generated logic is exhausting for reviewers. As a result, hidden bugs, fragile assumptions, and risky shortcuts can blend in beneath a surface that looks transparent.</p></section><section class="reader-section"><h2>What Comes Next</h2><p>Developers may increasingly treat public source code as a reason for closer inspection rather than a badge of reliability. Evaluating new utilities could shift toward stricter verification habits, such as isolating unfamiliar programs before running them or demanding clearer signs of active human maintenance. Until auditing workflows catch up with the pace of AI-assisted creation, users face a tougher choice about which open source tools deserve access to their machines.</p></section>
+      <div class="why-callout"><strong>Why it matters</strong><p>As AI lowers the barrier to publishing working software, the volume of open source code risks outpacing human capacity to inspect it thoroughly. Rethinking trust now helps developers avoid equating public availability with genuine security and maintainability.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Copy link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/ZFBmHTtVN4c" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#open-source</span><span class="tag-item">#vibe-coding</span><span class="tag-item">#ai</span><span class="tag-item">#cybersecurity</span><span class="tag-item">#hacker-news</span></div>
+    </div>
+      </article>
+
+      <aside class="reader-aside">
+        <div class="video-box">
+          <div class="player-frame" id="playerFrame">
+            <div class="lazy-poster" id="lazyPlayBtn" data-video-id="ZFBmHTtVN4c" role="button" tabindex="0" aria-label="Play Short">
+              <img src="https://i.ytimg.com/vi/ZFBmHTtVN4c/hqdefault.jpg" alt="Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem" />
+              <div class="media-play"><span class="play-disc"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+            </div>
+          </div>
+          <a class="btn btn-plain" style="width:100%;justify-content:center;" href="https://youtube.com/shorts/ZFBmHTtVN4c" target="_blank" rel="noopener noreferrer">YouTube Shorts ↗</a>
+        </div>
+        <div class="source-box"><p class="kicker">SOURCE</p><a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html" target="_blank" rel="noopener noreferrer">Hacker News (unixdigest.com) ↗</a></div>
+      </aside>
+    </div>
+
+    <section class="related-wrap"><p class="kicker lang-block-pl">Czytaj też</p><p class="kicker lang-block-en">Keep reading</p><div class="related-grid">
+        <a class="story-card" href="vKRhGwMmv54.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/vKRhGwMmv54/hqdefault.jpg" alt="Zero-Day Breach Exposes Ansible&#x27;s Official Registry to Supply Chain Risk" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">SPACE</span></div>
+          <h3 class="lang-block-pl">Poważne naruszenie oficjalnego rejestru Ansible zagraża łańcuchowi dostaw</h3>
+          <h3 class="lang-block-en">Zero-Day Breach Exposes Ansible&#x27;s Official Registry to Supply Chain Risk</h3>
+          <div class="card-foot"><span>Hacker News (lava.security)</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="0WQOnNjNt4I.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/0WQOnNjNt4I/hqdefault.jpg" alt="Anthropic Engineer Trojan Confirmation Ignites Claude Desktop Security Alarm" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">AI</span></div>
+          <h3 class="lang-block-pl">Burza po doniesieniach o trojanie w aplikacji Claude Desktop</h3>
+          <h3 class="lang-block-en">Anthropic Engineer Trojan Confirmation Ignites Claude Desktop Security Alarm</h3>
+          <div class="card-foot"><span>Hacker News (twitter.com)</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="umP1LD4NQHg.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/umP1LD4NQHg/hqdefault.jpg" alt="Is Modern Technology Pulling Up the Ladder Behind Builders?" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">CURIOSITIES</span></div>
+          <h3 class="lang-block-pl">Czy technologia zatrzaskuje drzwi przed kolejnymi twórcami?</h3>
+          <h3 class="lang-block-en">Is Modern Technology Pulling Up the Ladder Behind Builders?</h3>
+          <div class="card-foot"><span>Hacker News (joshstrange.com)</span><span class="card-arrow">→</span></div>
+        </a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="wordmark footer-mark"><span class="wordmark-dot" aria-hidden="true"></span><span>SignalPulse</span></div>
+      <div class="footer-right"><a href="../index.html" class="footer-link">Home</a><span class="footer-sep">·</span><a href="../sitemap.xml" class="footer-link">Sitemap</a></div>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="../assets/app.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d2834ae72044fe58a0d1551c13438c6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

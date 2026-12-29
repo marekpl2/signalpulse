@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-29T09:03:39.745841+00:00",
-  "count": 21,
+  "updated_at": "2026-12-29T18:03:23.325553+00:00",
+  "count": 22,
   "articles": [
+    {
+      "youtube_video_id": "ZFBmHTtVN4c",
+      "category": "TECH",
+      "published_at": "2026-12-29T18:03:04.412093+00:00",
+      "source_name": "Hacker News (unixdigest.com)",
+      "source_url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "tags": [
+        "open-source",
+        "vibe-coding",
+        "ai",
+        "cybersecurity",
+        "hacker-news"
+      ],
+      "en": {
+        "title": "Why Open Source Cannot Automatically Guarantee Safe Vibe Coded Software",
+        "summary": "A widely discussed article from Unix Digest on Hacker News warns developers not to trust vibe coded projects simply because their source code is public. The post sparked debate after gaining 148 points and 114 comments, highlighting how AI-generated software complicates long-standing assumptions about open source transparency.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Open source visibility does not automatically ensure safety when a project author relies on AI without deeply understanding the code.",
+          "Hidden bugs, fragile logic, and risky shortcuts can remain overlooked inside public repositories that reviewers lack the capacity to audit closely.",
+          "The Hacker News discussion, drawing 148 points and 114 comments, reflects growing skepticism around blindly running AI-built tools locally."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "An article published on Unix Digest caught the attention of the developer community on Hacker News with a blunt warning about vibe coded projects. The piece argues that publishing AI-generated code under an open source license does not make it trustworthy by default. With 148 points and 114 comments, the thread quickly turned into a broader conversation about how developers evaluate software they download and run.",
+              "For years, public repositories carried an implicit sense of accountability because outsiders could inspect every line. The discussion underscores a growing worry that this assumption no longer holds when creators ship code they barely understand themselves."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Traditional open source trust relies on two overlapping checks: an author who understands the codebase well enough to maintain it, and a community willing to review changes. Vibe coding disrupts the first check by letting AI models generate entire projects from high-level prompts, often faster than a human can rigorously verify them. While every file still sits openly in a repository, reading through large volumes of unfamiliar machine-generated logic is exhausting for reviewers. As a result, hidden bugs, fragile assumptions, and risky shortcuts can blend in beneath a surface that looks transparent."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "Developers may increasingly treat public source code as a reason for closer inspection rather than a badge of reliability. Evaluating new utilities could shift toward stricter verification habits, such as isolating unfamiliar programs before running them or demanding clearer signs of active human maintenance. Until auditing workflows catch up with the pace of AI-assisted creation, users face a tougher choice about which open source tools deserve access to their machines."
+            ]
+          }
+        ],
+        "why_it_matters": "As AI lowers the barrier to publishing working software, the volume of open source code risks outpacing human capacity to inspect it thoroughly. Rethinking trust now helps developers avoid equating public availability with genuine security and maintainability."
+      },
+      "pl": {
+        "title": "Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem",
+        "summary": "Popularny artykuł serwisu Unix Digest na Hacker News ostrzega, że publiczny dostęp do kodu źródłowego nie gwarantuje bezpieczeństwa projektów tworzonych metodą vibe coding. Dyskusja, która zebrała 148 punktów i 114 komentarzy, pokazuje, jak oprogramowanie generowane przez AI podważa tradycyjne rozumienie zaufania w świecie open source.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Sama jawność repozytorium nie chroni użytkownika, jeśli autor projektu opiera się na AI i sam nie rozumie w pełni działania swojego kodu.",
+          "Ukryte błędy, krucha logika i ryzykowne skróty mogą łatwo umknąć uwadze zmęczonych recenzentów przeglądających obszerny kod.",
+          "Wątek na Hacker News ze 148 punktami i 114 komentarzami pokazuje rosnącą ostrożność wobec uruchamiania takich narzędzi na własnych komputerach."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Artykuł opublikowany na łamach Unix Digest wywołał żywą dyskusję na Hacker News dzięki ostrzeżeniu dotyczącemu projektów typu vibe coding. Jego teza jest jednoznaczna: udostępnienie kodu w modelu open source nie oznacza automatycznie, że można mu zaufać. Wpis zdobył 148 punktów i 114 komentarzy, stając się punktem wyjścia do szerszej debaty o tym, jak dziś weryfikować pobierane narzędzia.",
+              "Przez lata otwarte repozytoria dawały poczucie bezpieczeństwa, ponieważ każdy mógł zajrzeć do każdej linijki programu. Społeczność zwraca jednak uwagę, że ta zasada traci moc, gdy twórca publikuje kod generowany przez AI, którego sam nie potrafi dokładnie prześledzić."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Zaufanie do tradycyjnego open source opiera się na dwóch filarach: autorze świadomie zarządzającym architekturą oraz osobach z zewnątrz gotowych kontrolować wprowadzane zmiany. Vibe coding osłabia pierwszy z nich, ponieważ modele AI potrafią błyskawicznie zbudować cały projekt na podstawie ogólnych poleceń, wyprzedzając realną zdolność człowieka do jego weryfikacji. Choć pliki źródłowe nadal pozostają jawne, dokładna analiza dużych ilości maszynowo napisanej logiki jest dla recenzentów żmudna i wyczerpująca. W efekcie ukryte błędy, kruche rozwiązania i ryzykowne uproszczenia mogą pozostać niezauważone mimo pozorów pełnej przejrzystości."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Programiści mogą coraz częściej traktować otwarty kod nie jako dowód jakości, lecz jako materiał wymagający sceptycznej weryfikacji. Bezpieczne podejście do nowych narzędzi będzie prawdopodobnie wymagać ostrzejszych nawyków, takich jak dokładniejsza ocena aktywnej opieki nad projektem czy ostrożniejsze uruchamianie nieznanych programów. Dopóki procesy audytu nie nadążą za tempem generowania kodu przez AI, użytkownicy muszą sami uważniej decydować, co trafia na ich maszyny."
+            ]
+          }
+        ],
+        "why_it_matters": "Gdy sztuczna inteligencja radykalnie ułatwia publikowanie działającego oprogramowania, ilość otwartego kodu zaczyna przerastać ludzkie możliwości jego rzetelnego sprawdzenia. Nowe spojrzenie na zaufanie w open source pomaga uniknąć mylenia samej dostępności plików z rzeczywistym bezpieczeństwem i trwałością projektu."
+      }
+    },
     {
       "youtube_video_id": "vKRhGwMmv54",
       "category": "SPACE",
