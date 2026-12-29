@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2026-12-28T18:03:06.648196+00:00",
-  "count": 20,
+  "updated_at": "2026-12-29T09:03:39.745841+00:00",
+  "count": 21,
   "articles": [
+    {
+      "youtube_video_id": "vKRhGwMmv54",
+      "category": "SPACE",
+      "published_at": "2026-12-29T09:03:19.853929+00:00",
+      "source_name": "Hacker News (lava.security)",
+      "source_url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "tags": [
+        "Ansible",
+        "Ansible Galaxy",
+        "cybersecurity",
+        "supply chain",
+        "zero-day"
+      ],
+      "en": {
+        "title": "Zero-Day Breach Exposes Ansible's Official Registry to Supply Chain Risk",
+        "summary": "Security researchers at Lava uncovered an actively exploited zero-day vulnerability inside Ansible Galaxy, the official registry organizations rely on to download automation collections. Because a compromised central hub undermines trust in default package sources, engineers worldwide are being urged to inspect their environments and verify their collections immediately.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Researchers at Lava discovered an exploited zero-day flaw in Ansible's official registry, creating an urgent software supply chain threat.",
+          "Organizations pulling automation collections from default central sources can no longer assume their downloaded packages are trustworthy.",
+          "Operations teams should audit their Ansible setups and follow Lava's published guidance to verify the integrity of their collections."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Ansible's official registry, Ansible Galaxy, has suffered a major security breach stemming from an exploited zero-day vulnerability. Researchers at Lava identified the flaw inside the central distribution hub that engineering and IT teams across the globe depend on to fetch automation collections. Because the vulnerability was exploited at the registry level, the incident immediately escalated into a broad supply chain concern. Any organization that routinely downloads packages from the official source faces potential exposure.",
+              "The discovery puts global infrastructure operations on high alert and highlights the danger of relying blindly on default upstream repositories. Rather than affecting only a single isolated project, a breach at the registry level casts doubt over the wider ecosystem of downloaded collections. Lava's published guidance calls on teams to stop assuming package safety and perform active verification."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Automation platforms such as Ansible depend on centralized registries so engineers can easily share and pull reusable collections. In normal operation, teams treat the official hub as an authoritative source, allowing systems and deployment workflows to fetch default packages with minimal friction. When an attacker exploits a zero-day flaw inside that central hub, the single point of distribution becomes a leverage point for supply chain risk. Without independent checks, downstream systems cannot reliably distinguish untouched official packages from potentially compromised ones."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "The immediate priority for engineering and security teams is to inspect existing Ansible deployments and verify every collection pulled from the official registry. Organizations should consult Lava's published guidance to review their setups and avoid blindly trusting default upstream downloads while assessing exposure. Looking ahead, the incident underscores the need for stronger verification habits around automation tooling, as technical details beyond the exploited zero-day are not covered in the initial briefing. Teams that delay auditing their collections risk running unverified automation code in sensitive environments."
+            ]
+          }
+        ],
+        "why_it_matters": "Automation registries sit at the heart of modern infrastructure, meaning a single upstream breach can ripple across countless organizations at once. Incidents like this remind engineering teams that default trust in official hubs is no substitute for ongoing package verification."
+      },
+      "pl": {
+        "title": "Poważne naruszenie oficjalnego rejestru Ansible zagraża łańcuchowi dostaw",
+        "summary": "Badacze bezpieczeństwa z Lava wykryli wykorzystywaną lukę zero-day w Ansible Galaxy, oficjalnym rejestrze służącym firmom na całym świecie do pobierania kolekcji automatyzacji. Ponieważ przejęcie centralnego repozytorium podważa zaufanie do domyślnych źródeł pakietów, inżynierowie muszą pilnie sprawdzić swoje środowiska i zweryfikować używane kolekcje.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Badacze z Lava odkryli wykorzystywaną lukę zero-day w oficjalnym rejestrze Ansible, co tworzy pilne zagrożenie dla łańcucha dostaw oprogramowania.",
+          "Organizacje pobierające kolekcje automatyzacji z domyślnych, centralnych źródeł nie mogą obecnie zakładać, że pobrane pakiety są bezpieczne.",
+          "Zespoły inżynierskie powinny skontrolować swoją konfigurację Ansible i zweryfikować kolekcje zgodnie z opublikowanymi wytycznymi Lava."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Oficjalny rejestr Ansible, znany jako Ansible Galaxy, padł ofiarą poważnego naruszenia bezpieczeństwa związanego z wykorzystaną luką zero-day. Badacze z firmy Lava zidentyfikowali podatność w centralnym repozytorium, z którego zespoły IT na całym świecie pobierają kolekcje automatyzacji. Fakt, że błąd został wykorzystany bezpośrednio na poziomie samego rejestru, natychmiast nadał sprawie rangę zagrożenia dla łańcucha dostaw. Każda organizacja regularnie pobierająca pakiety z oficjalnego źródła musi teraz liczyć się z potencjalnym ryzykiem.",
+              "Odkrycie postawiło w stan gotowości zespoły odpowiedzialne za infrastrukturę na całym świecie i pokazało, jak ryzykowne jest bezkrytyczne poleganie na domyślnych ustawieniach. Nie chodzi tu o problem pojedynczego projektu, lecz o podważenie zaufania do całego ekosystemu pobieranych kolekcji. Zalecenia opublikowane przez Lava wzywają administratorów, by przestali zakładać bezpieczeństwo pakietów i przeprowadzili ich aktywną weryfikację."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Platformy automatyzacji takie jak Ansible korzystają z centralnych rejestrów, aby inżynierowie mogli wygodnie udostępniać i pobierać gotowe kolekcje. W codziennej pracy zespoły traktują oficjalny hub jako zaufane źródło, pozwalając swoim systemom i procesom wdrożeniowym pobierać domyślne pakiety bez dodatkowej kontroli. Gdy atakujący wykorzysta lukę zero-day w takim centralnym punkcie dystrybucji, jedna podatność przekłada się na ryzyko dla całego łańcucha dostaw. Bez niezależnej weryfikacji systemy odbiorców nie są w stanie pewnie odróżnić nienaruszonych oficjalnych pakietów od potencjalnie skompromitowanych."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Najpilniejszym krokiem dla zespołów inżynierskich i działów bezpieczeństwa jest przegląd obecnych wdrożeń Ansible oraz weryfikacja wszystkich kolekcji pobranych z oficjalnego rejestru. Organizacje powinny skorzystać z opublikowanych wskazówek Lava, aby sprawdzić swoje środowiska i powstrzymać się od ślepego zaufania do domyślnych źródeł podczas oceny zagrożenia. W szerszej perspektywie incydent podkreśla potrzebę wzmocnienia mechanizmów weryfikacji wokół narzędzi automatyzacji, zwłaszcza że wstępny komunikat nie podaje jeszcze szczegółów technicznych wykraczających poza samą lukę zero-day. Zespoły, które zwlekają z audytem swoich kolekcji, ryzykują uruchamianie niezweryfikowanego kodu automatyzacji w wrażliwej infrastrukturze."
+            ]
+          }
+        ],
+        "why_it_matters": "Rejestry automatyzacji stanowią fundament nowoczesnej infrastruktury, więc naruszenie jednego centralnego źródła może jednocześnie dotknąć niezliczoną liczbę organizacji. Tego typu incydenty przypominają zespołom inżynierskim, że domyślne zaufanie do oficjalnych repozytoriów nie zastąpi bieżącej weryfikacji pobieranych pakietów."
+      }
+    },
     {
       "youtube_video_id": "0WQOnNjNt4I",
       "category": "AI",
