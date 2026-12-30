@@ -1,0 +1,78 @@
+{
+  "youtube_video_id": "UV4ExSPlHx4",
+  "category": "CURIOSITIES",
+  "published_at": "2026-12-30T09:02:54.483690+00:00",
+  "source_name": "Hacker News (wakefield.co)",
+  "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "tags": [
+    "Linux",
+    "glibc",
+    "cybersecurity",
+    "CVE-2026-136270",
+    "open source"
+  ],
+  "en": {
+    "title": "A 26-Year-Old glibc Bug Granted Linux Users Root Without Passwords",
+    "summary": "A 26-year-old vulnerability tracked as CVE-2026-136270 allowed any regular user on most Linux systems to obtain full root access without entering a password. By choosing the character set used by the su command for error messages, users could trigger a hidden flaw in glibc that stayed buried until its fix on December 8, 2026.",
+    "read_minutes": 3,
+    "takeaways": [
+      "Tracked as CVE-2026-136270, a 26-year-old flaw hid inside glibc, the core library powering most Linux systems.",
+      "Any regular user could pick the character set used by the su command for error messages, opening a path to full root access without a password.",
+      "glibc patched the vulnerability on December 8, 2026, making timely updates essential for Linux machines still running older builds."
+    ],
+    "sections": [
+      {
+        "heading": "What Happened",
+        "paragraphs": [
+          "Research published on wakefield.co brought to light a decades-old local privilege escalation flaw buried inside glibc, the foundational library powering most Linux systems today. Tracked as CVE-2026-136270, the vulnerability stayed hidden for 26 years before glibc finally released a fix on December 8, 2026. Because glibc underpins everyday utilities across the Linux ecosystem, the bug reached a broad range of installations.",
+          "What made the finding especially startling was how ordinary its trigger appeared on the surface. Any unprivileged local user could pick the character set that the su command used for its error messages, turning a minor formatting preference into a hidden path to full root access without a password."
+        ]
+      },
+      {
+        "heading": "How It Works",
+        "paragraphs": [
+          "The su command runs with elevated privileges so that it can verify credentials and switch accounts, meaning every core library routine it calls operates inside a sensitive security boundary. When a regular user can choose the character set glibc uses for error output during that privileged run, user-influenced settings pass directly into code deep inside the library. Under CVE-2026-136270, that seemingly harmless choice opened an unintended escalation path straight to full root control. Instead of simply changing how an error message was encoded or displayed, the flaw let an ordinary account bypass the password requirement entirely."
+        ]
+      },
+      {
+        "heading": "What Comes Next",
+        "paragraphs": [
+          "With glibc shipping a fix on December 8, 2026, administrators and Linux users now face the practical job of rolling out updated library packages across active systems and aging machines alike. Real-world risk tends to linger longest on deployments that update slowly or rely on older code that rarely gets touched. The flaw also underlines a realistic limit of mature open-source infrastructure: time in production does not guarantee safety, because quiet bugs in core libraries can survive for decades. Going forward, patching promptly and scrutinizing how privileged tools accept user-controlled settings like character sets remain essential defenses."
+        ]
+      }
+    ],
+    "why_it_matters": "When a flaw survives 26 years inside a core building block like glibc, it exposes how fragile the boundary between everyday settings and total system control can be. It is a stark reminder that even the most trusted, long-running infrastructure code still demands ongoing scrutiny and prompt patching."
+  },
+  "pl": {
+    "title": "26-letni błąd w glibc dawał uprawnienia roota bez hasła",
+    "summary": "Ukryta przez 26 lat luka CVE-2026-136270 pozwalała dowolnemu zwykłemu użytkownikowi na większości systemów Linux przejąć pełne uprawnienia roota bez znajomości hasła. Wykorzystując wybór zestawu znaków używanego przez polecenie su w komunikatach o błędach, można było uruchomić podatność w bibliotece glibc, poprawioną dopiero 8 grudnia 2026 roku.",
+    "read_minutes": 3,
+    "takeaways": [
+      "Podatność CVE-2026-136270 przez 26 lat pozostawała ukryta w glibc, podstawowej bibliotece obsługującej większość systemów Linux.",
+      "Zwykły użytkownik mógł wskazać zestaw znaków dla komunikatów błędów polecenia su, co otwierało drogę do pełnych uprawnień roota bez hasła.",
+      "Twórcy glibc załatali lukę 8 grudnia 2026 roku, ale nieaktualizowane maszyny wciąż pozostają narażone."
+    ],
+    "sections": [
+      {
+        "heading": "Co się wydarzyło",
+        "paragraphs": [
+          "Analiza opublikowana w serwisie wakefield.co ujawniła wieloletnią lukę lokalnej eskalacji uprawnień ukrytą w glibc, czyli fundamentalnej bibliotece napędzającej większość współczesnych systemów Linux. Podatność oznaczona jako CVE-2026-136270 przetrwała w kodzie niepostrzeżenie przez 26 lat, zanim glibc doczekało się poprawki 8 grudnia 2026 roku. Ponieważ biblioteka ta stanowi bazę dla codziennych narzędzi systemowych w niemal całym ekosystemie Linuksa, zasięg problemu okazał się bardzo szeroki.",
+          "Największe zdziwienie budzi jednak sam punkt wyjścia dla ataku. Zwykły użytkownik bez uprawnień administratora mógł wybrać zestaw znaków używany przez polecenie su do wyświetlania komunikatów o błędach, zamieniając niepozorną opcję w bezpośrednią ścieżkę do przejęcia konta root bez hasła."
+        ]
+      },
+      {
+        "heading": "Jak to działa",
+        "paragraphs": [
+          "Narzędzie su działa z podwyższonymi uprawnieniami, ponieważ musi weryfikować poświadczenia i przełączać konta użytkowników, przez co każda funkcja biblioteczna wywoływana podczas jego pracy znajduje się za krytyczną granicą bezpieczeństwa. Gdy zwykły użytkownik ma wpływ na zestaw znaków wykorzystywany przez glibc do obsługi komunikatów o błędach, sterowane przez niego ustawienie trafia prosto do głębokich warstw podstawowej biblioteki systemowej. W przypadku CVE-2026-136270 ten pozornie niegroźny wybór otwierał nieprzewidzianą ścieżkę eskalacji uprawnień. Zamiast ograniczyć się do zmiany sposobu wyświetlania tekstu, mechanizm ten pozwalał przejść z poziomu zwykłego konta do pełnej kontroli administratora bez podawania hasła."
+        ]
+      },
+      {
+        "heading": "Co dalej",
+        "paragraphs": [
+          "Po wydaniu poprawki w glibc 8 grudnia 2026 roku administratorzy i użytkownicy Linuksa stają przed pilnym zadaniem zaktualizowania biblioteki zarówno na aktywnych maszynach, jak i w starszych środowiskach. Nawet gdy łata jest już dostępna, ryzyko najdłużej utrzymuje się na systemach rzadko aktualizowanych lub opartych na wiekowym kodzie, do którego nikt od lat nie zagląda. Ta historia pokazuje również ważną granicę dojrzałości oprogramowania open source: długi staż nie daje gwarancji bezpieczeństwa, bo subtelne błędy w zaufanych bibliotekach potrafią przetrwać dekady. W praktyce najlepszą ochroną pozostaje terminowe wdrażanie poprawek oraz większa ostrożność przy projektowaniu narzędzi uprzywilejowanych obsługujących ustawienia zależne od użytkownika."
+        ]
+      }
+    ],
+    "why_it_matters": "Skoro poważna luka potrafi przetrwać 26 lat w tak fundamentalnym elemencie jak glibc, wyraźnie widać, jak cienka bywa granica między drobnym ustawieniem systemowym a całkowitą utratą kontroli nad maszyną. To mocne przypomnienie, że nawet najbardziej sprawdzone fundamenty infrastruktury wymagają stałego nadzoru i regularnych aktualizacji."
+  }
+}
