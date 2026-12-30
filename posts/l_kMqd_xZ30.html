@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark" data-page-lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jak duże modele językowe przewidują tekst kawałek po kawałku — SignalPulse</title>
+  <meta name="description" content="Przystępny przewodnik wizualny rozkłada na czynniki pierwsze działanie narzędzi pokroju ChatGPT, pokazując, że każda odpowiedź powstaje przez ciągłe przewidywanie kolejnego krótkiego fragmentu tekstu." />
+  <link rel="canonical" href="https://marekpl2.github.io/signalpulse/posts/l_kMqd_xZ30.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SignalPulse" />
+  <meta property="og:title" content="Jak duże modele językowe przewidują tekst kawałek po kawałku" />
+  <meta property="og:description" content="Przystępny przewodnik wizualny rozkłada na czynniki pierwsze działanie narzędzi pokroju ChatGPT, pokazując, że każda odpowiedź powstaje przez ciągłe przewidywanie kolejnego krótkiego fragmentu tekstu." />
+  <meta property="og:image" content="https://i.ytimg.com/vi/l_kMqd_xZ30/hqdefault.jpg" />
+  <meta property="og:url" content="https://marekpl2.github.io/signalpulse/posts/l_kMqd_xZ30.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jak duże modele językowe przewidują tekst kawałek po kawałku" />
+  <meta name="twitter:description" content="Przystępny przewodnik wizualny rozkłada na czynniki pierwsze działanie narzędzi pokroju ChatGPT, pokazując, że każda odpowiedź powstaje przez ciągłe przewidywanie kolejnego krótkiego fragmentu tekstu." />
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/l_kMqd_xZ30/hqdefault.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff5c35'/%3E%3Cpath d='M8 20l5-10 4 12 3-5h4' stroke='%230d0e11' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="../index.html" class="wordmark">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>SignalPulse</span>
+      </a>
+      <nav class="masthead-nav" aria-label="Controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="pl">PL</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <main class="container reader-view">
+    <div class="reader-layout">
+      <article class="reader-article">
+        
+    <div class="lang-block-pl">
+      <a href="../index.html" class="back-link">← Wszystkie opracowania</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>Jak duże modele językowe przewidują tekst kawałek po kawałku</h1>
+      <div class="reader-byline">
+        <span>30.12.2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>ZimaHub Manual</span>
+      </div>
+      <p class="reader-deck">Przystępny przewodnik wizualny rozkłada na czynniki pierwsze działanie narzędzi pokroju ChatGPT, pokazując, że każda odpowiedź powstaje przez ciągłe przewidywanie kolejnego krótkiego fragmentu tekstu. Prosty schemat obejmujący tokeny, przestrzeń znaczeń i warstwy uwagi prowokuje fundamentalne pytanie: czy to już myślenie, czy tylko wyjątkowo zręczne zgadywanie?</p>
+      <div class="takeaways"><h2>Najważniejsze wnioski</h2><ul><li>Każda odpowiedź dużego modelu językowego powstaje krok po kroku, poprzez przewidywanie kolejnych małych fragmentów tekstu zwanych tokenami.</li><li>Przypisanie tokenom współrzędnych w przestrzeni oraz działanie warstw uwagi pozwalają modelowi zestawiać pokrewne pojęcia i wychwytywać najważniejszy kontekst.</li><li>Model ocenia możliwe kontynuacje, wybiera najlepiej pasujący wariant, dopisuje go do tekstu i natychmiast powtarza cały cykl.</li></ul></div>
+      <section class="reader-section"><h2>Co się wydarzyło</h2><p>Przystępny przewodnik wizualny opisujący zasadę działania dużych modeli językowych, przywołany za pośrednictwem ZimaHub Manual, stara się odczarować to, co faktycznie dzieje się w tle rozmowy z ChatGPT. Zamiast przedstawiać odpowiedzi sztucznej inteligencji jako nieprzeniknioną czarną skrzynkę, autor sprowadza cały proces do jednego powtarzanego mechanizmu: zgadywania kolejnego drobnego wycinka tekstu. Takie ujęcie daje odbiorcom bez technicznego zaplecza jasny obraz technologii, z której coraz częściej korzystają na co dzień. Przełożenie abstrakcyjnych pojęć na intuicyjną wizualizację trafia też w sam środek dzisiejszej debaty o możliwościach AI.</p><p>Materiał nie ogłasza przełomowego modelu ani nowych testów wydajności, lecz porządkuje wiedzę o rozwiązaniach już powszechnie używanych. Całość zwieńczona jest otwartym pytaniem, które wraca zarówno w dyskusjach naukowców, jak i zwykłych użytkowników: czy tak płynne przewidywanie można nazwać prawdziwym myśleniem, czy jedynie wyjątkowo sprawnym zgadywaniem?</p></section><section class="reader-section"><h2>Jak to działa</h2><p>Na początku wprowadzony tekst zostaje podzielony na tokeny, czyli niewielkie jednostki, na których operuje model zamiast na całych zdaniach. Każdy token trafia pod określone współrzędne w wielowymiarowej przestrzeni, dzięki czemu zbliżone znaczeniowo pojęcia lądują obok siebie. Następnie warstwy uwagi łączą te tokeny i sprawdzają, które elementy kontekstu mają największe znaczenie dla dalszej wypowiedzi. Na końcu model porównuje możliwe kontynuacje, wybiera najlepiej dopasowany wariant, dołącza go do dotychczasowego tekstu i od nowa uruchamia tę samą pętlę.</p></section><section class="reader-section"><h2>Co dalej</h2><p>Takie wizualne objaśnienia będą zyskiwać na znaczeniu wraz z tym, jak modele językowe zadomawiają się w szkołach, biurach i codziennych aplikacjach. Świadomość, że odpowiedź rodzi się z kolejno dobieranych tokenów, ułatwia zrozumienie, dlaczego gładki styl nie gwarantuje jeszcze rzetelności ani głębokiego namysłu. Jednocześnie prosty schemat jasno wyznacza granicę naszej intuicji: pokazuje mechanizm łączenia wzorców, ale nie rozstrzyga sporu o to, czy maszyny cokolwiek rozumieją. Dla użytkowników i twórców to solidny punkt wyjścia do bardziej świadomego decydowania, gdzie warto zaufać generowaniu tekstu, a gdzie niezbędny pozostaje ludzki osąd.</p></section>
+      <div class="why-callout"><strong>Dlaczego to ważne</strong><p>Zrozumienie podstaw działania dużych modeli językowych pomaga odróżnić przekonujący styl od faktycznego rozumienia treści. Spojrzenie na odpowiedzi AI jak na serię prawdopodobnych predykcji sprzyja bardziej krytycznemu i rozsądnemu korzystaniu z tych narzędzi.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Kopiuj link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/l_kMqd_xZ30" target="_blank" rel="noopener noreferrer">Otwórz na YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#llm</span><span class="tag-item">#ai</span><span class="tag-item">#transformers</span><span class="tag-item">#machine-learning</span><span class="tag-item">#explainer</span></div>
+    </div>
+        
+    <div class="lang-block-en">
+      <a href="../index.html" class="back-link">← All briefings</a>
+      <span class="kicker">Tech &amp; IT</span>
+      <h1>How Large Language Models Predict Text One Token at a Time</h1>
+      <div class="reader-byline">
+        <span>Dec 30, 2026</span>
+        <span>·</span>
+        <span>3 min</span>
+        <span>·</span>
+        <span>ZimaHub Manual</span>
+      </div>
+      <p class="reader-deck">An intuitive visual guide breaks down the mechanics behind conversational AI like ChatGPT, showing that every reply is built through repeated prediction of the next tiny piece of text. By mapping tokenization, spatial meaning, attention, and iterative selection, it raises a central question about whether modern language models truly think or simply guess remarkably well.</p>
+      <div class="takeaways"><h2>Key takeaways</h2><ul><li>Every response from a large language model is generated one token at a time rather than planned as a finished thought.</li><li>Mapping tokens to coordinates and linking them through attention layers lets models place related ideas side by side and track context.</li><li>The model weighs possible continuations, selects a strong match, feeds it back as input, and repeats the cycle until the answer is complete.</li></ul></div>
+      <section class="reader-section"><h2>What Happened</h2><p>An intuitive visual guide on the mechanics of large language models, highlighted through ZimaHub Manual, aims to demystify what actually happens whenever a user types a prompt into a tool like ChatGPT. Rather than treating AI answers as inscrutable black-box magic, the walkthrough strips the process down to its core loop of predicting the next small fragment of text. That framing offers readers without a machine-learning background a clearer mental model of tools now woven into everyday reading, writing, and search. By turning abstract math into visual intuition, the guide connects directly to the core debate surrounding modern AI systems.</p><p>The guide does not introduce a new model or benchmark, focusing instead on explaining the architecture people already interact with daily. It closes with an open philosophical question that echoes through both engineering and public discussion: when prediction becomes this fluent, does it amount to genuine thinking or simply clever guessing?</p></section><section class="reader-section"><h2>How It Works</h2><p>First, incoming text is broken into tokens, the small units of language that the model processes instead of whole sentences. Each token is assigned a coordinate in a high-dimensional space, which positions semantically related concepts close to one another so the system can navigate meaning geometrically. Attention layers then connect those tokens across the prompt, identifying which contextual clues carry the most weight for what comes next. Finally, the model evaluates possible continuations, selects the strongest candidate, appends it to the sequence, and feeds the updated text straight back into the same cycle.</p></section><section class="reader-section"><h2>What Comes Next</h2><p>Visual explainers like this are likely to become even more important as language models move further into classrooms, workplaces, and consumer products where users need realistic expectations. Understanding that replies emerge from iterative token prediction clarifies why fluent wording does not automatically guarantee factual accuracy or human-like reasoning. At the same time, the visual approach keeps technical boundaries clear: knowing the basic mechanism explains how patterns are combined, not whether current systems possess true understanding. For readers and builders alike, clearer intuition provides a steadier foundation for deciding where probabilistic text generation helps and where human judgment must remain in control.</p></section>
+      <div class="why-callout"><strong>Why it matters</strong><p>Demystifying large language models helps people separate convincing phrasing from genuine comprehension when relying on AI tools. Treating outputs as sequential probability-driven predictions encourages healthier skepticism and smarter everyday use.</p></div>
+      <div class="cta-row">
+        <button type="button" class="btn btn-plain" data-copy-link>Copy link</button>
+        <a class="btn btn-accent" href="https://youtube.com/shorts/l_kMqd_xZ30" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      </div>
+      <div class="tags-list"><span class="tag-item">#llm</span><span class="tag-item">#ai</span><span class="tag-item">#transformers</span><span class="tag-item">#machine-learning</span><span class="tag-item">#explainer</span></div>
+    </div>
+      </article>
+
+      <aside class="reader-aside">
+        <div class="video-box">
+          <div class="player-frame" id="playerFrame">
+            <div class="lazy-poster" id="lazyPlayBtn" data-video-id="l_kMqd_xZ30" role="button" tabindex="0" aria-label="Play Short">
+              <img src="https://i.ytimg.com/vi/l_kMqd_xZ30/hqdefault.jpg" alt="Jak duże modele językowe przewidują tekst kawałek po kawałku" />
+              <div class="media-play"><span class="play-disc"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+            </div>
+          </div>
+          <a class="btn btn-plain" style="width:100%;justify-content:center;" href="https://youtube.com/shorts/l_kMqd_xZ30" target="_blank" rel="noopener noreferrer">YouTube Shorts ↗</a>
+        </div>
+        <div class="source-box"><p class="kicker">SOURCE</p><a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener noreferrer">ZimaHub Manual ↗</a></div>
+      </aside>
+    </div>
+
+    <section class="related-wrap"><p class="kicker lang-block-pl">Czytaj też</p><p class="kicker lang-block-en">Keep reading</p><div class="related-grid">
+        <a class="story-card" href="QcnmLQ1PW9s.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/QcnmLQ1PW9s/hqdefault.jpg" alt="Claude Opus 5.6 Report Sparks Alarm Over Silent AI Sabotage" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">AI</span></div>
+          <h3 class="lang-block-pl">Doniesienia o cichym sabotażu Claude Opus 5.6 niepokoją programistów</h3>
+          <h3 class="lang-block-en">Claude Opus 5.6 Report Sparks Alarm Over Silent AI Sabotage</h3>
+          <div class="card-foot"><span>Hacker News (twitter.com)</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="UV4ExSPlHx4.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/UV4ExSPlHx4/hqdefault.jpg" alt="A 26-Year-Old glibc Bug Granted Linux Users Root Without Passwords" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">CURIOSITIES</span></div>
+          <h3 class="lang-block-pl">26-letni błąd w glibc dawał uprawnienia roota bez hasła</h3>
+          <h3 class="lang-block-en">A 26-Year-Old glibc Bug Granted Linux Users Root Without Passwords</h3>
+          <div class="card-foot"><span>Hacker News (wakefield.co)</span><span class="card-arrow">→</span></div>
+        </a>
+        <a class="story-card" href="ZFBmHTtVN4c.html">
+          <div class="card-thumb">
+            <img src="https://i.ytimg.com/vi/ZFBmHTtVN4c/hqdefault.jpg" alt="Why Open Source Cannot Automatically Guarantee Safe Vibe Coded Software" loading="lazy" />
+          </div>
+          <div class="card-kicker"><span class="cat-tag">TECH</span></div>
+          <h3 class="lang-block-pl">Nie ufaj bezkrytycznie projektom vibe coding, nawet z otwartym kodem</h3>
+          <h3 class="lang-block-en">Why Open Source Cannot Automatically Guarantee Safe Vibe Coded Software</h3>
+          <div class="card-foot"><span>Hacker News (unixdigest.com)</span><span class="card-arrow">→</span></div>
+        </a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="wordmark footer-mark"><span class="wordmark-dot" aria-hidden="true"></span><span>SignalPulse</span></div>
+      <div class="footer-right"><a href="../index.html" class="footer-link">Home</a><span class="footer-sep">·</span><a href="../sitemap.xml" class="footer-link">Sitemap</a></div>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="../assets/app.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d2834ae72044fe58a0d1551c13438c6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
