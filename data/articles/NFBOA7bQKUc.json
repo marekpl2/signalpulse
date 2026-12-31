@@ -1,0 +1,78 @@
+{
+  "youtube_video_id": "NFBOA7bQKUc",
+  "category": "SPACE",
+  "published_at": "2026-12-31T09:01:48.539126+00:00",
+  "source_name": "Hacker News (spectrum.ieee.org)",
+  "source_url": "https://spectrum.ieee.org/moon-radio-spectrum",
+  "tags": [
+    "space",
+    "moon",
+    "radio-spectrum",
+    "telecommunications",
+    "astronomy"
+  ],
+  "en": {
+    "title": "Who Gets the Moon's Radio Spectrum as Lunar Traffic Grows?",
+    "summary": "Nations are set to meet in 2027 to weigh new radio rules as growing lunar activity raises the risk of a communications traffic jam. The talks will balance competing needs for mission links and navigation against scientific calls to protect quiet zones for deep-space listening.",
+    "read_minutes": 3,
+    "takeaways": [
+      "In 2027, nations will negotiate new global rules governing how lunar missions use radio spectrum.",
+      "Every rover, lander, and orbiter depends on clear frequencies to communicate with Earth, navigate safely, and return data.",
+      "The outcome will decide whether lunar airwaves are shared equally or claimed first-come, first-served, while safeguarding radio-quiet zones for telescopes."
+    ],
+    "sections": [
+      {
+        "heading": "What Happened",
+        "paragraphs": [
+          "As interest in lunar exploration intensifies, the Moon is heading toward a crowded radio environment. In 2027, nations plan to gather to consider new rules governing how lunar missions access and share radio spectrum. Without updated international agreements, signals from competing spacecraft risk colliding and drowning each other out in static. The discussion, highlighted in reporting by IEEE Spectrum, frames spectrum allocation as one of the defining governance challenges for the next era of lunar operations.",
+          "The stakes extend well beyond routine engineering coordination between mission teams. Scientists are pressing to preserve quiet zones kept free of stray transmissions so telescopes can observe faint signals from the deep universe. At the core of the debate lies a fundamental question of access: whether lunar airwaves should be shared equally among nations or claimed by whoever arrives first."
+        ]
+      },
+      {
+        "heading": "How It Works",
+        "paragraphs": [
+          "Radio spectrum is a finite resource made up of frequency bands that carry wireless information across space. Every lunar rover, lander, and orbiting satellite depends on these bands to talk to Earth, navigate safely, and transmit scientific data. When multiple missions transmit on the same or adjacent frequencies without strict coordination, their signals overlap and produce interference, effectively turning critical communications into unusable static. Sensitive radio telescopes face an even tighter constraint because stray emissions from nearby equipment can mask extremely weak cosmic signals, which is why researchers argue dedicated quiet zones must be built into the rules."
+        ]
+      },
+      {
+        "heading": "What Comes Next",
+        "paragraphs": [
+          "The 2027 deliberations will test whether countries can agree on practical standards before congestion turns into a routine hazard. Clear rules could enable safer navigation and reliable data links for a diverse mix of missions while carving out protected areas for astronomy. Yet reaching consensus will be difficult, as nations and mission operators may disagree over how to weigh equal access against first-mover priority. Ultimately, the agreements reached, or left unresolved, will shape who can operate freely across our nearest celestial neighbor."
+        ]
+      }
+    ],
+    "why_it_matters": "Spectrum rules act as the invisible traffic law of space exploration, turning a finite natural resource into workable infrastructure. Deciding who gets priority on lunar airwaves now will determine whether the Moon becomes a cooperatively shared frontier for science and exploration or a noisy free-for-all."
+  },
+  "pl": {
+    "title": "Wyścig o pasma radiowe na Księżycu: świat szykuje nowe zasady",
+    "summary": "W 2027 roku państwa świata zajmą się nowymi zasadami korzystania z pasm radiowych na Księżycu, ponieważ rosnący ruch misji grozi komunikacyjnym korkiem. Stawką jest nie tylko bezpieczna łączność łazików, lądowników i satelitów, lecz także ochrona stref ciszy radiowej dla teleskopów badających odległy wszechświat.",
+    "read_minutes": 3,
+    "takeaways": [
+      "W 2027 roku kraje spotkają się, aby ustalić nowe zasady przydziału częstotliwości radiowych dla misji księżycowych.",
+      "Bez globalnych porozumień konkurujące pojazdy i satelity mogą wzajemnie zagłuszać się szumem.",
+      "Debata rozstrzygnie, czy księżycowy eter ma być dzielony po równo, czy zajmowany na zasadzie kto pierwszy, ten lepszy, oraz jak chronić ciszę radiową dla nauki."
+    ],
+    "sections": [
+      {
+        "heading": "Co się wydarzyło",
+        "paragraphs": [
+          "Wokół Księżyca i na jego powierzchni narasta ryzyko prawdziwego korka radiowego. Dlatego w 2027 roku państwa planują spotkać się, by wypracować nowe zasady dostępu do księżycowych pasm radiowych. Bez jasnych, międzynarodowych ustaleń rosnąca liczba misji może prowadzić do wzajemnego zagłuszania sygnałów i utraty cennej łączności. Jak zwraca uwagę serwis IEEE Spectrum, rozmowy te dotyczą znacznie więcej niż samych anten i parametrów sprzętu.",
+          "Naukowcy domagają się wyznaczenia stref ciszy radiowej, wolnych od przypadkowych zakłóceń. Takie obszary są niezbędne, aby teleskopy mogły bez przeszkód nasłuchiwać niezwykle słabych sygnałów z głębi wszechświata. Cały spór sprowadza się w gruncie rzeczy do pytania o dostęp: czy pasma nad Księżycem mają być dzielone sprawiedliwie między wszystkich, czy przypadać tym, którzy dotrą tam pierwsi."
+        ]
+      },
+      {
+        "heading": "Jak to działa",
+        "paragraphs": [
+          "Widmo radiowe to ograniczony zasób częstotliwości służących do bezprzewodowego przesyłania danych i poleceń w kosmosie. Każdy łazik, lądownik oraz krążący nad powierzchnią satelita potrzebuje wolnego pasma, aby utrzymywać kontakt z Ziemią, bezpiecznie nawigować i odsyłać zebrane dane. Gdy kilka urządzeń nadaje jednocześnie na tych samych lub zbyt bliskich częstotliwościach, ich fale nakładają się na siebie, zamieniając ważne informacje w trudny do przebicia szum. Jeszcze wyższą wrażliwość wykazują teleskopy radiowe, ponieważ nawet słabe, uboczne emisje z sąsiedniej aparatury potrafią skutecznie przykryć ślady zjawisk z odległego kosmosu."
+        ]
+      },
+      {
+        "heading": "Co dalej",
+        "paragraphs": [
+          "Negocjacje zaplanowane na 2027 rok pokażą, czy społeczność międzynarodowa zdoła uzgodnić wspólne reguły, zanim zakłócenia staną się codziennym problemem. Przejrzyste porozumienie ułatwiłoby bezpieczną nawigację i niezawodną transmisję danych, a jednocześnie pozwoliłoby zabezpieczyć obszary kluczowe dla astronomii. Osiągnięcie kompromisu nie będzie jednak proste, bo interesy państw i operatorów misji mogą się ścierać w kwestii równego dostępu oraz pierwszeństwa. Od wyników tych rozmów zależy, kto i na jakich warunkach będzie mógł swobodnie działać na naszym najbliższym kosmicznym sąsiedzie."
+        ]
+      }
+    ],
+    "why_it_matters": "Regulacje dotyczące widma radiowego pełnią w kosmosie rolę niewidzialnego kodeksu drogowego, który zamienia ograniczony zasób w użyteczną infrastrukturę. To, jak podzielimy dziś księżycowe fale, przesądzi, czy Srebrny Glob pozostanie przestrzenią uporządkowanej współpracy i nauki, czy zamieni się w chaotyczną, zagłuszającą się strefę wpływów."
+  }
+}
