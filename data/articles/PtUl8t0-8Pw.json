@@ -1,0 +1,78 @@
+{
+  "youtube_video_id": "PtUl8t0-8Pw",
+  "category": "CURIOSITIES",
+  "published_at": "2026-12-31T18:04:56.182555+00:00",
+  "source_name": "Hacker News (csrc.nist.gov)",
+  "source_url": "https://csrc.nist.gov/projects/crypto-transitions",
+  "tags": [
+    "cryptography",
+    "cybersecurity",
+    "nist",
+    "standards",
+    "infosec"
+  ],
+  "en": {
+    "title": "NIST Refreshes Official Tracker for Expiring Cryptographic Algorithm Approvals",
+    "summary": "On December 30, 2026, NIST updated its Cryptographic Algorithm Transitions page, a public tracker detailing when approved digital security standards lose their standing. By pairing current statuses with scheduled transition dates, the resource reminds engineers that cryptographic trust always comes with an expiration date.",
+    "read_minutes": 3,
+    "takeaways": [
+      "NIST refreshed its public Cryptographic Algorithm Transitions page on December 30, 2026.",
+      "Approved algorithms, key sizes, and security parameters are granted for specific uses rather than permanently.",
+      "Publishing status-change dates in advance helps engineering teams replace expiring tools before they lose approval."
+    ],
+    "sections": [
+      {
+        "heading": "What Happened",
+        "paragraphs": [
+          "On December 30, 2026, the National Institute of Standards and Technology updated its Cryptographic Algorithm Transitions page on its Computer Security Resource Center website. The public reference serves as an official status tracker for the cryptographic standards that underpin digital security systems. Rather than treating security approvals as permanent endorsements, the tracker documents which algorithms remain approved and when their status is scheduled to change. The update drew renewed attention on Hacker News, spotlighting how closely developers monitor the shelf life of foundational security building blocks.",
+          "Many people assume that once a cryptographic method is certified, it stays safe and accepted indefinitely. NIST's refreshed page underscores the opposite reality by putting upcoming transition dates in plain view for anyone maintaining protected software or infrastructure."
+        ]
+      },
+      {
+        "heading": "How It Works",
+        "paragraphs": [
+          "NIST evaluates and approves cryptographic algorithms, key sizes, and other parameters for specific security uses rather than issuing blanket, open-ended approvals. Each entry on the Cryptographic Algorithm Transitions page pairs an algorithm's current approval status with the dates when that standing is set to shift. This structured lifecycle lets organizations track how approved tools move toward transition or end of approval over time. By consolidating status and timing in one place, the page turns complex standards governance into an actionable schedule."
+        ]
+      },
+      {
+        "heading": "What Comes Next",
+        "paragraphs": [
+          "Engineering and security teams will continue to rely on the tracker to audit existing deployments and schedule upgrades before legacy components lose official approval. Because migrating cryptographic parameters across production systems takes coordination and testing, checking status-change dates early helps prevent rushed overhauls. At the same time, the tracker provides visibility rather than automatic protection, meaning teams still bear responsibility for acting on those timelines. As cryptographic standards evolve, keeping track of expiring approvals remains an ongoing operational task rather than a one-time checkbox."
+        ]
+      }
+    ],
+    "why_it_matters": "Digital security depends on algorithms and key sizes that eventually age out of official approval, making transition planning just as important as choosing strong protection today. A clear public timeline gives engineers the lead time needed to retire expiring locks before they turn into compliance or security blind spots."
+  },
+  "pl": {
+    "title": "NIST aktualizuje publiczny harmonogram wygasania algorytmów kryptograficznych",
+    "summary": "30 grudnia 2026 roku NIST odświeżył stronę Cryptographic Algorithm Transitions, czyli publiczny wykaz pokazujący, kiedy zatwierdzone standardy bezpieczeństwa cyfrowego tracą ważność. Zestawienie aktualnych statusów z konkretnymi datami zmian przypomina inżynierom, że zaufanie w kryptografii zawsze ma termin przydatności.",
+    "read_minutes": 3,
+    "takeaways": [
+      "30 grudnia 2026 roku NIST zaktualizował publiczną stronę Cryptographic Algorithm Transitions.",
+      "Zatwierdzenia algorytmów, długości kluczy i innych parametrów obowiązują do konkretnych zastosowań, a nie bezterminowo.",
+      "Jawne daty zmian statusu pozwalają zespołom inżynierskim zaplanować wymianę narzędzi, zanim stracą one oficjalną aprobatę."
+    ],
+    "sections": [
+      {
+        "heading": "Co się wydarzyło",
+        "paragraphs": [
+          "30 grudnia 2026 roku Narodowy Instytut Norm i Technologii (NIST) odświeżył stronę Cryptographic Algorithm Transitions w serwisie csrc.nist.gov. To publiczne zestawienie pełni rolę oficjalnego rejestru statusów dla narzędzi kryptograficznych wykorzystywanych w systemach bezpieczeństwa cyfrowego. Zamiast traktować zatwierdzone rozwiązania jako raz na zawsze pewne, strona pokazuje, które algorytmy nadal mają aprobatę i kiedy ich status ulegnie zmianie. Aktualizacja zwróciła uwagę użytkowników serwisu Hacker News, przypominając, jak uważnie branża technologiczna śledzi cykl życia podstawowych mechanizmów ochrony danych.",
+          "Wiele osób zakłada, że skoro dana metoda szyfrowania została oficjalnie zatwierdzona, można na niej polegać bez końca. Odświeżona strona NIST wyraźnie obala to przekonanie, pokazując w jednym miejscu nadchodzące daty przejścia i wygasania aprobaty."
+        ]
+      },
+      {
+        "heading": "Jak to działa",
+        "paragraphs": [
+          "NIST zatwierdza algorytmy kryptograficzne, długości kluczy oraz inne parametry bezpieczeństwa wyłącznie do określonych zastosowań, nie udzielając im bezterminowych gwarancji. Każda pozycja na stronie Cryptographic Algorithm Transitions łączy bieżący status algorytmu z datami, w których ten status się zmienia. Taki przejrzysty harmonogram pozwala organizacjom śledzić, jak poszczególne rozwiązania stopniowo zbliżają się do końca okresu zatwierdzenia. W praktyce przekłada to zawiłe reguły standaryzacyjne na czytelny kalendarz, z którego mogą korzystać projektanci i administratorzy systemów."
+        ]
+      },
+      {
+        "heading": "Co dalej",
+        "paragraphs": [
+          "Zespoły inżynierskie i specjaliści od bezpieczeństwa będą wykorzystywać ten rejestr do przeglądów swoich wdrożeń oraz planowania migracji, zanim starsze rozwiązania wypadną z listy zatwierdzonych. Wymiana parametrów kryptograficznych w działających systemach wymaga czasu, koordynacji i testów, dlatego wczesne śledzenie terminów pozwala uniknąć nerwowych aktualizacji w ostatniej chwili. Sam rejestr zapewnia jednak wyłącznie przejrzystą informację, a nie automatyczną ochronę, więc odpowiedzialność za wdrożenie zmian nadal spoczywa na operatorach infrastruktury. Wraz z rozwojem standardów kontrolowanie wygasających aprobat pozostaje stałym elementem utrzymania bezpieczeństwa, a nie jednorazowym zadaniem."
+        ]
+      }
+    ],
+    "why_it_matters": "Bezpieczeństwo cyfrowe opiera się na algorytmach i rozmiarach kluczy, które z czasem przestają spełniać kryteria oficjalnego zatwierdzenia, dlatego planowanie migracji jest równie ważne jak sam wybór ochrony. Czytelny publiczny harmonogram daje inżynierom czas potrzebny na wymianę wygasających zabezpieczeń, zanim zamienią się one w luki w bezpieczeństwie lub zgodności."
+  }
+}
