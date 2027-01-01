@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2027-01-01T09:02:43.711089+00:00",
-  "count": 28,
+  "updated_at": "2027-01-01T18:03:07.371818+00:00",
+  "count": 29,
   "articles": [
+    {
+      "youtube_video_id": "z2gHVgabiIs",
+      "category": "TECH",
+      "published_at": "2027-01-01T18:02:47.172791+00:00",
+      "source_name": "Hacker News (github.com)",
+      "source_url": "https://github.com/ianchitdas/Cadence",
+      "tags": [
+        "windows",
+        "calendar",
+        "productivity",
+        "github",
+        "hacker-news"
+      ],
+      "en": {
+        "title": "Cadence Turns Windows Into a No-Scroll Full-Year Wall Calendar",
+        "summary": "Cadence is a new local Windows year planner, shared via Show HN and hosted on GitHub under ianchitdas/Cadence, that displays January through December in one continuous view. By replacing monthly tabs and scrolling with a single 31-column grid, it brings the instant clarity of a paper wall calendar to the desktop.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Cadence displays all 12 months simultaneously in a single 31-column grid scaled to fit one Windows window without scrolling.",
+          "The project runs locally as a dedicated desktop planner rather than splitting long-term schedules across separate monthly views.",
+          "Shared on Hacker News via GitHub, the tool focuses on big-picture annual visibility over tab-heavy calendar navigation."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "A local Windows year planner called Cadence has debuted on Hacker News as a Show HN project, with its repository hosted on GitHub at ianchitdas/Cadence. The application aims to solve a familiar friction point in digital scheduling: seeing an entire year without constantly clicking between separate monthly tabs or scrolling down long views. Instead of borrowing the paginated layout of conventional calendar software, Cadence recreates the simplicity of a printed wall calendar inside a single desktop window.",
+              "Most modern calendar apps optimize for daily agendas and weekly time slots, which leaves long-range planning scattered across disconnected screens. Cadence flips that default by prioritizing annual context above granular navigation. Every month from January through December remains on screen simultaneously, letting users scan the year ahead at a glance."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "At the center of Cadence is a continuous, 12-month wall grid arranged across 31 horizontal columns representing days of the month. That unified matrix is designed to fit right inside the application window with no scrolling required, keeping the full calendar anchored in view. Because Cadence operates as a local Windows application dedicated specifically to year planning, it avoids burying the layout behind tab bars or multi-screen month switching. The result is a single spatial canvas where the sequence, pacing, and span of months are immediately legible."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "For users drawn to minimal, local Windows utilities, Cadence offers a focused alternative to sprawling productivity suites. At the same time, fitting an entire year into one non-scrolling window carries inherent trade-offs, especially around screen real estate, readability on smaller displays, and accommodating detailed notes inside compact cells. Whether people trade familiar monthly tabs for a unified wall grid will depend on how heavily they lean on high-level annual planning versus granular daily scheduling. Even so, the simplicity of the concept makes it worth watching for anyone who misses seeing the full timeline at once."
+            ]
+          }
+        ],
+        "why_it_matters": "Digital tools often trade broad spatial overview for layered menus, making long-term time feel harder to grasp than it does on paper. Cadence shows how rethinking one core layout constraint—eliminating scrolling to fit the whole year on screen—can give local desktop software a clear advantage."
+      },
+      "pl": {
+        "title": "Cadence pokazuje cały rok na jednym ekranie bez przewijania",
+        "summary": "Cadence to lokalny planer roczny dla systemu Windows, zaprezentowany na Hacker News w ramach Show HN i udostępniony na GitHubie jako ianchitdas/Cadence. Aplikacja zastępuje osobne zakładki miesięczne i przewijanie jedną ciągłą siatką na 31 kolumn, przenosząc czytelność klasycznego kalendarza ściennego na pulpit.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Cadence wyświetla wszystkie 12 miesięcy jednocześnie w jednej siatce o 31 kolumnach, dopasowanej do okna bez przewijania.",
+          "Program działa lokalnie jako dedykowany planer dla systemu Windows, stawiając na szybki podgląd całego roku zamiast przełączania zakładek.",
+          "Projekt udostępniony na GitHubie i przedstawiony na Hacker News upraszcza planowanie długoterminowe, czerpiąc z tradycyjnego kalendarza ściennego."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Na Hacker News w sekcji Show HN zaprezentowano Cadence — lokalny planer roczny dla systemu Windows, którego repozytorium znajduje się na GitHubie pod nazwą ianchitdas/Cadence. Narzędzie odpowiada na dobrze znany problem cyfrowych kalendarzy, w których spojrzenie kilka miesięcy w przód wymaga nieustannego klikania między zakładkami lub przewijania widoku. Zamiast powielać schemat dzielony na pojedyncze miesiące, autor zaproponował układ przypominający tradycyjny kalendarz ścienny mieszczący się w jednym oknie.",
+              "Większość popularnych aplikacji kalendarzowych koncentruje się na widoku dnia lub tygodnia, przez co szersza perspektywa łatwo ginie między kolejnymi ekranami. Cadence odwraca te proporcje i na pierwszym miejscu stawia całościowy obraz roku. Wszystkie miesiące od stycznia do grudnia pozostają widoczne równocześnie, więc cały harmonogram można ogarnąć jednym spojrzeniem."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Podstawą Cadence jest jedna ciągła siatka obejmująca dwanaście miesięcy i rozciągająca się na 31 kolumn odpowiadających kolejnym dniom. Taki układ został zaprojektowany tak, aby w całości mieścił się w oknie programu bez potrzeby przewijania ekranu. Ponieważ aplikacja działa lokalnie jako dedykowany planer roczny dla Windows, nie rozbija roku na oddzielne widoki ani paski zakładek. W efekcie użytkownik dostaje stałą, czytelną przestrzeń roboczą, na której następstwo miesięcy i ich wzajemne położenie są widoczne od razu."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "Dla użytkowników ceniących proste, lokalne narzędzia dla systemu Windows Cadence stanowi ciekawą alternatywę wobec rozbudowanych pakietów produktywności. Jednocześnie zmieszczenie całego roku w jednym nieprzewijanym oknie wiąże się z naturalnymi kompromisami, dotyczącymi przede wszystkim miejsca na ekranie, czytelności na mniejszych monitorach i przestrzeni na szczegółowe notatki. To, czy użytkownicy zamienią znajome zakładki miesięczne na jedną pełną siatkę, zależy od tego, czy bardziej potrzebują planowania w skali roku, czy precyzyjnego układania dnia. Mimo to sama prostota tego podejścia może zainteresować każdego, kto w cyfrowych kalendarzach tęskni za szerszą perspektywą."
+            ]
+          }
+        ],
+        "why_it_matters": "Cyfrowe narzędzia często poświęcają czytelny ogląd całości na rzecz wielopoziomowych menu, przez co trudniej uchwycić w nich dłuższy horyzont czasowy niż na papierze. Cadence przypomina, że zmiana jednego założenia interfejsu — rezygnacja z przewijania na rzecz widoku całego roku — potrafi nadać lokalnej aplikacji realną przewagę."
+      }
+    },
     {
       "youtube_video_id": "KSSGXYmgdPE",
       "category": "AI",
