@@ -1,8 +1,86 @@
 {
   "brand": "SignalPulse",
-  "updated_at": "2027-01-02T08:29:55.668015+00:00",
-  "count": 30,
+  "updated_at": "2027-01-02T09:03:17.560639+00:00",
+  "count": 31,
   "articles": [
+    {
+      "youtube_video_id": "mndlIEbRrSs",
+      "category": "SPACE",
+      "published_at": "2027-01-02T09:03:01.172466+00:00",
+      "source_name": "Latest from Space.com",
+      "source_url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "tags": [
+        "space",
+        "artemis-iii",
+        "starship",
+        "blue-moon",
+        "lunar-exploration"
+      ],
+      "en": {
+        "title": "Artemis III, Starship, and Blue Moon Lead 2027 Spaceflight",
+        "summary": "Space.com highlights twelve major space missions to watch in 2027, headlined by NASA's Artemis III, Starship, and Blue Moon. Together with upcoming Mars exploration and asteroid-hunting efforts, the slate signals an ambitious year extending well beyond Earth orbit.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Artemis III anchors a twelve-mission 2027 lineup focused heavily on returning to the Moon.",
+          "A new generation of lunar landers, including Starship and Blue Moon, takes center stage.",
+          "Missions targeting Mars and asteroids broaden the year's reach into deep space."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Space.com compiled a preview of twelve standout space missions to follow throughout 2027, spanning targets from the Moon to deeper reaches of the solar system. At the forefront sits NASA's Artemis III, described as the next major step forward in the Artemis program. Alongside it, hardware including Starship and Blue Moon represents a new generation of lunar landers built for returning to the lunar surface.",
+              "The 2027 calendar does not stop at Earth's closest neighbor. Mars exploration and asteroid-hunting missions round out the outlook, underscoring how broadly modern spaceflight agendas now stretch beyond low Earth orbit."
+            ]
+          },
+          {
+            "heading": "How It Works",
+            "paragraphs": [
+              "Modern deep-space exploration divides complex goals across specialized vehicles rather than relying on a single all-purpose spacecraft. Dedicated lunar landers like Starship and Blue Moon are designed to bridge orbital space and the lunar surface, separating heavy transport duties from descent and landing operations within the broader Artemis framework. Meanwhile, Mars and asteroid missions depend on carefully engineered deep-space trajectories, autonomous navigation, and scientific instruments built to operate far from Earth without real-time ground control."
+            ]
+          },
+          {
+            "heading": "What Comes Next",
+            "paragraphs": [
+              "As these twelve missions advance through 2027, observers will be watching how closely ambitious timelines align with the technical realities of deep-space flight. Developing and proving new lunar landers carries significant engineering and operational challenges, meaning schedule adjustments remain an ever-present factor in spaceflight. Still, steady progress across lunar, Martian, and asteroid missions would mark a pivotal stretch for both government space agencies and their industry partners."
+            ]
+          }
+        ],
+        "why_it_matters": "Taken together, the 2027 mission lineup shows spaceflight pivoting decisively from near-Earth operations toward sustained exploration of the Moon, Mars, and smaller solar system bodies. How these flagship vehicles and deep-space missions perform will help define the pace and credibility of human and robotic exploration in the years ahead."
+      },
+      "pl": {
+        "title": "Artemis III, Starship i Blue Moon otwierają kosmiczny rok 2027",
+        "summary": "Portal Space.com wyróżnił dwanaście kluczowych misji kosmicznych wartych obserwowania w 2027 roku, na czele z Artemis III, Starshipem i Blue Moon. Obok ambitnych projektów księżycowych na pierwszym planie znajdą się także badania Marsa oraz poszukiwanie asteroid, sięgające daleko poza orbitę Ziemi.",
+        "read_minutes": 3,
+        "takeaways": [
+          "Misja Artemis III otwiera zestawienie dwunastu najważniejszych lotów kosmicznych zapowiadanych na 2027 rok.",
+          "Nowa generacja lądowników księżycowych, w tym Starship i Blue Moon, staje się fundamentem powrotu na Srebrny Glob.",
+          "Plany eksploracji Marsa i badania asteroid pokazują, że tegoroczny kalendarz wyraźnie wykracza poza orbitę okołoziemską."
+        ],
+        "sections": [
+          {
+            "heading": "Co się wydarzyło",
+            "paragraphs": [
+              "Redakcja Space.com zebrała dwanaście najciekawszych misji kosmicznych, które warto śledzić w 2027 roku i które obejmują cele położone daleko poza orbitą Ziemi. Listę otwiera realizowana przez NASA misja Artemis III, uznawana za kolejny duży krok w ramach programu Artemis. Tuż obok niej uwagę przyciągają Starship oraz Blue Moon, reprezentujące nową generację lądowników projektowanych z myślą o powrocie na powierzchnię Księżyca.",
+              "Tegoroczne plany nie ograniczają się jednak do najbliższego sąsiada naszej planety. Zestawienie uzupełniają misje ukierunkowane na badanie Marsa oraz tropienie asteroid, co dobrze oddaje rosnący rozmach współczesnej eksploracji głębokiego kosmosu."
+            ]
+          },
+          {
+            "heading": "Jak to działa",
+            "paragraphs": [
+              "Nowoczesne wyprawy w daleki kosmos rozdzielają zadania między wyspecjalizowane statki, zamiast polegać na jednej uniwersalnej konstrukcji. Lądowniki takie jak Starship i Blue Moon odpowiadają za pokonanie kluczowego etapu między orbitą a powierzchnią Księżyca, wpisując się w szerszą architekturę programu Artemis. Z kolei misje marsjańskie oraz te poświęcone asteroidom bazują na precyzyjnie zaplanowanych trajektoriach międzyplanetarnych, autonomicznej nawigacji i aparaturze naukowej przystosowanej do działania bez bieżącego sterowania z Ziemi."
+            ]
+          },
+          {
+            "heading": "Co dalej",
+            "paragraphs": [
+              "W miarę jak zapowiadane misje będą przechodzić w kolejne etapy realizacji w 2027 roku, kluczowe stanie się pytanie, na ile ambitne harmonogramy wytrzymają zderzenie z wymaganiami technicznymi. Budowa i sprawdzanie nowych lądowników księżycowych wiąże się ze złożonymi wyzwaniami inżynieryjnymi, dlatego korekty terminów pozostają stałym elementem współczesnych lotów kosmicznych. Mimo to postępy równolegle na kierunkach księżycowym, marsjańskim i asteroidowym mogą uczynić ten rok wyjątkowo istotnym zarówno dla agencji rządowych, jak i ich partnerów przemysłowych."
+            ]
+          }
+        ],
+        "why_it_matters": "Zestaw dwunastu misji na 2027 rok pokazuje wyraźne przesunięcie uwagi sektora kosmicznego z orbity okołoziemskiej ku Księżycowi, Marsowi oraz mniejszym ciałom Układu Słonecznego. Wyniki tych programów przesądzą o tempie i wiarygodności dalszej eksploracji załogowej oraz bezzałogowej w kolejnych latach."
+      }
+    },
     {
       "youtube_video_id": "pdvMSqNGGq4",
       "category": "TECH",
